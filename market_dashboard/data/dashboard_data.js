@@ -1,6 +1,6 @@
-// Auto-generated on 2026-11-29T03:10:17.158391
+// Auto-generated on 2026-11-30T03:38:10.689428
 const DASHBOARD_DATA = {
-  "timestamp": "2026-11-29T03:09:42.964851",
+  "timestamp": "2026-11-30T03:37:44.718008",
   "indices": {
     "nifty50": {
       "value": 25607.2,
@@ -45,42 +45,42 @@ const DASHBOARD_DATA = {
       "direction": "positive"
     },
     "usdinr": {
-      "value": 92.99,
-      "change": 0.54,
-      "change_pct": 0.58,
+      "value": 92.9,
+      "change": 0.46,
+      "change_pct": 0.49,
       "direction": "positive"
     }
   },
   "commodities": {
     "gold": {
-      "value": 3639.6,
-      "change": 103.8,
-      "change_pct": 2.94,
+      "value": 3696.3,
+      "change": 56.7,
+      "change_pct": 1.56,
       "direction": "positive"
     },
     "silver": {
-      "value": 43.17,
-      "change": 3.12,
-      "change_pct": 7.78,
+      "value": 44.53,
+      "change": 1.36,
+      "change_pct": 3.16,
       "direction": "positive"
     },
     "copper": {
-      "value": 5.52,
-      "change": 0.18,
-      "change_pct": 3.46,
+      "value": 5.61,
+      "change": 0.09,
+      "change_pct": 1.69,
       "direction": "positive"
     },
     "crude": {
-      "value": 83.08,
-      "change": -0.6,
-      "change_pct": -0.72,
-      "direction": "negative"
+      "value": 83.82,
+      "change": 0.74,
+      "change_pct": 0.89,
+      "direction": "positive"
     },
     "naturalgas": {
-      "value": 3.49,
-      "change": 0.22,
-      "change_pct": 6.79,
-      "direction": "positive"
+      "value": 3.44,
+      "change": -0.05,
+      "change_pct": -1.32,
+      "direction": "negative"
     }
   },
   "screener": {
@@ -1066,17 +1066,17 @@ const DASHBOARD_DATA = {
   "fii_dii": {
     "last_sessions": [
       {
-        "date": "29 Nov 2026",
+        "date": "30 Nov 2026",
         "fii_net": 672.09,
         "dii_net": 410.05
       },
       {
-        "date": "28 Nov 2026",
+        "date": "29 Nov 2026",
         "fii_net": -1711.19,
         "dii_net": 955.9
       },
       {
-        "date": "27 Nov 2026",
+        "date": "28 Nov 2026",
         "fii_net": -2811.97,
         "dii_net": 4168.17
       }
@@ -1099,8 +1099,8 @@ const DASHBOARD_DATA = {
       "change_pct": -1.72
     },
     "crude": {
-      "value": 83.08,
-      "change_pct": -0.72
+      "value": 83.82,
+      "change_pct": 0.89
     },
     "reasons": [
       "\ud83c\udf0f US markets positive: Dow +1.2%, NASDAQ +2.3%"
@@ -1114,9 +1114,9 @@ const DASHBOARD_DATA = {
       },
       {
         "icon": "\u26fd",
-        "label": "Crude $83.08",
-        "sublabel": "-0.7%",
-        "status": "positive"
+        "label": "Crude $83.82",
+        "sublabel": "+0.9%",
+        "status": "negative"
       },
       {
         "icon": "\ud83c\uddfa\ud83c\uddf8",
@@ -1131,7 +1131,7 @@ const DASHBOARD_DATA = {
         "status": "positive"
       }
     ],
-    "score": 5
+    "score": 4
   },
   "predictions": [
     {
@@ -1158,151 +1158,141 @@ const DASHBOARD_DATA = {
   "news": {
     "top_stories": [
       {
-        "headline": "India\u2019s November market surge comes with big dose of caution from options traders",
+        "headline": "GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/india-s-november-market-surge-comes-with-big-dose-of-caution-from-options-traders-14091014.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-rises-150-pts-signals-firm-start-for-sensex-nifty-asian-markets-rally-wall-street-rebounds-14091376.html",
         "sentiment": "positive",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "Concurrent Gainers: 9 stocks that gain for 5 days in a row",
+        "headline": "NBFC loans against shares, bonds surge 47% to Rs 39,136 crore in FY26",
         "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/136241215.cms",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-loans-against-shares-bonds-surge-47-to-rs-39136-crore-in-fy26/articleshow/136279127.cms",
         "sentiment": "positive",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
+        "headline": "Gold loan boom in UP, Gujarat, Rajasthan comes with higher repayment stress",
         "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/microcap-winners-greaves-cotton-thomas-cook-among-10-stocks-with-gains-of-up-to-50/slideshow/136238905.cms",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-loan-boom-in-up-gujarat-rajasthan-comes-with-higher-repayment-stress/articleshow/136278865.cms",
         "sentiment": "positive",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "Korean stocks\u2019 116% run gives way to a bust with few parallels",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/markets/global-markets/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels-14091019.html",
-        "sentiment": "neutral",
+        "headline": "Cement companies expect higher H2 growth on housing, infra push",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/cement-companies-expect-higher-h2-growth-on-housing-infra-push/articleshow/136278802.cms",
+        "sentiment": "positive",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "Medical technology platform Integris Medtech IPO to hit Dalal Street on December 4 with Rs 600 crore fresh issue",
+        "headline": "Tata Sons Board Meets Today | US Tech stocks resume rally | APL Apollo Open offer in focus",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/ipo/medical-technology-platform-integris-medtech-ipo-to-hit-dalal-street-on-december-4-with-rs-600-crore-fresh-issue-14091000.html",
-        "sentiment": "neutral",
-        "stocks": [],
+        "url": "https://www.moneycontrol.com/news/videos/business/earnings/tata-sons-board-meets-today-us-tech-stocks-resume-rally-apl-apollo-open-offer-in-focus-14091387.html",
+        "sentiment": "positive",
+        "stocks": [
+          "TATA"
+        ],
         "category": "general"
       }
     ],
     "earnings": [
       {
-        "headline": "Strong economic growth expected in Q2, but headwinds loom ahead",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/opinion/strong-economic-growth-expected-in-q2-but-headwinds-loom-ahead-14090566.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "earnings"
-      },
-      {
-        "headline": "Realty shares snap 5-day rally amid profit booking; Godrej Properties, Phoenix Mills, Prestige Estates fall up to 3%",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/realty-shares-snap-5-day-rally-amid-profit-booking-godrej-properties-phoenix-mills-prestige-estates-fall-up-to-3-14090429.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "earnings"
-      },
-      {
-        "headline": "LIC portfolio stocks! 10 stocks where LIC had the highest stake in Q2. How many do you own?",
+        "headline": "42 BSE 500 firms surpass FY26 profit in first half of FY27",
         "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/lic-portfolio-stocks-10-stocks-where-lic-had-the-highest-stake-in-q2-how-many-do-you-own/slideshow/136241053.cms",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/42-bse-500-firms-surpass-fy26-profit-in-first-half-of-fy27/articleshow/136278387.cms",
         "sentiment": "positive",
         "stocks": [],
         "category": "earnings"
       }
     ],
-    "orders": [],
-    "regulatory": [
+    "orders": [
       {
-        "headline": "Daily Voice: RBI likely to hike rates in December; markets have priced in 25 bps hike, says GoalFi founder",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-rbi-likely-to-hike-rates-in-december-markets-have-priced-in-25-bps-hike-says-goalfi-founder-14091008.html",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "regulatory"
+        "headline": "Chandrasekaran reviews Tata Steel-APL Apollo deal amid SEBI, investor concerns",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/chandrasekaran-reviews-tata-steel-apl-apollo-deal-amid-sebi-investor-concerns/articleshow/136278755.cms",
+        "sentiment": "negative",
+        "stocks": [
+          "TATA"
+        ],
+        "category": "orders"
       },
       {
-        "headline": "Norges Bank, ICICI Prudential MF, ValueQuest lead Rs 570-crore Quality Power QIP",
+        "headline": "KEC International shares in focus on Rs 1,407 crore order win",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/norges-bank-icici-prudential-mf-valuequest-lead-rs-570-crore-quality-power-qip-14090791.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/kec-international-shares-in-focus-on-rs-1-407-crore-order-win-14090926.html",
+        "sentiment": "neutral",
+        "stocks": [],
+        "category": "orders"
+      },
+      {
+        "headline": "APL Apollo Tubes shares in focus as board to review Tata Steel deal, says values interest of all shareholders",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/apl-apollo-tubes-shares-in-focus-as-board-to-review-tata-steel-deal-says-values-interest-of-all-shareholders/articleshow/136280188.cms",
         "sentiment": "neutral",
         "stocks": [
-          "ICICI"
+          "TATA"
         ],
-        "category": "regulatory"
+        "category": "orders"
       },
       {
-        "headline": "SEBI chief on market reforms, pre-IPO trading, F&O segment and AI safeguards: Full text of interview with CNBC-Awaaz",
+        "headline": "Tata Steel shares in focus on board meet to review shareholder feedback on APL Apollo deal",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-shares-in-focus-on-board-meet-to-review-shareholder-feedback-on-apl-apollo-deal/articleshow/136280042.cms",
+        "sentiment": "neutral",
+        "stocks": [
+          "TATA"
+        ],
+        "category": "orders"
+      }
+    ],
+    "regulatory": [
+      {
+        "headline": "Trading Plan: Can Nifty 50, Bank Nifty rebound sharply after a day of selling pressure amid consolidation?",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/sebi-chief-on-market-reforms-pre-ipo-trading-f-o-segment-and-ai-safeguards-full-text-of-interview-with-cnbc-awaaz-14090765.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-bank-nifty-rebound-sharply-after-a-day-of-selling-pressure-amid-consolidation-14091392.html",
         "sentiment": "neutral",
         "stocks": [],
         "category": "regulatory"
       },
       {
-        "headline": "'Planning India-made AI model for securities market': SEBI chairman Tuhin Kanta Pandey",
+        "headline": "Dalal Street Week Ahead: RBI policy, US jobs, manufacturing & services PMI, auto sales among 10 key factors to watch",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/planning-india-made-ai-model-for-securities-market-sebi-chairman-tuhin-kanta-pandey-14090735.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/dalal-street-week-ahead-rbi-policy-us-jobs-manufacturing-services-pmi-auto-sales-among-10-key-factors-to-watch-14091290.html",
         "sentiment": "neutral",
         "stocks": [],
         "category": "regulatory"
       },
       {
-        "headline": "SEBI chief bats for simpler investment process, says there's need to deepen F&O segment",
+        "headline": "RBI rate decision, crude oil prices among key factors to watch in stock market this week",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/sebi-chief-bats-for-simpler-investment-process-says-there-s-need-to-deepen-f-o-segment-14090720.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/rbi-policy-decision-crude-oil-prices-and-fpi-flows-to-guide-stock-market-this-week-14091193.html",
         "sentiment": "neutral",
+        "stocks": [],
+        "category": "regulatory"
+      },
+      {
+        "headline": "Sebi, RBI close to resolving deadlock over bank deposit ratings",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-rbi-close-to-resolving-deadlock-over-bank-deposit-ratings/articleshow/136278640.cms",
+        "sentiment": "neutral",
+        "stocks": [],
+        "category": "regulatory"
+      },
+      {
+        "headline": "50-bps RBI hike on the cards? Inflation and growth fuel debate",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/50-bps-rbi-hike-on-the-cards-inflation-and-growth-fuel-debate/articleshow/136278706.cms",
+        "sentiment": "positive",
         "stocks": [],
         "category": "regulatory"
       }
     ],
-    "insider": [
-      {
-        "headline": "International Gemological Institute achieves MPS as Blackstone sells 1.55% stake to Stallion Asset, Old Bridge MF among seven investors",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/international-gemological-institute-achieves-mps-as-blackstone-sells-1-55-stake-to-stallion-asset-old-bridge-mf-among-seven-investors-14090553.html",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "insider"
-      },
-      {
-        "headline": "Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes",
-        "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/jaiprakash-power-ventures-cartrade-tech-among-11-smallcap-stocks-that-plunged-the-most-in-a-year-but-mutual-funds-raised-stakes/slideshow/136242594.cms",
-        "sentiment": "negative",
-        "stocks": [],
-        "category": "insider"
-      },
-      {
-        "headline": "Blackstone sells 1.55% stake in IGI for Rs 280 crore to meet public shareholding norms",
-        "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/blackstone-sells-1-55-stake-in-igi-for-rs-280-crore-to-meet-public-shareholding-norms/articleshow/136228297.cms",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "insider"
-      },
-      {
-        "headline": "Zee Entertainment launches Re 600 crore share buyback at Rs 91 per share; window opens December 1",
-        "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/zee-entertainment-launches-re-600-crore-share-buyback-at-rs-91-per-share-window-opens-december-1/articleshow/136226381.cms",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "insider"
-      }
-    ],
+    "insider": [],
     "geopolitical": [
       {
         "headline": "\ud83d\udd4a\ufe0f Global Markets Rally on Easing Geopolitical Tensions",
@@ -1339,31 +1329,9 @@ const DASHBOARD_DATA = {
   "ipos": {
     "source": "InvestorGain",
     "source_url": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-    "fetched_at": "2026-11-29T08:40:17.034872+05:30",
+    "fetched_at": "2026-11-30T09:08:10.595669+05:30",
     "disclaimer": "Grey market premium is unofficial, unregulated and indicative only. It does not guarantee listing gains or represent investment advice.",
     "open": [
-      {
-        "name": "Airpro Technology",
-        "exchange": "NSE SME",
-        "category": "SME",
-        "status": "open",
-        "gmp": 3.0,
-        "gmp_pct": 3.03,
-        "issue_price": 99.0,
-        "estimated_listing_price": 102.0,
-        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast. Overall subscription reported at 0.8x.",
-        "issue_size": "\u20b935.64 Cr",
-        "lot_size": 1200,
-        "open_date": "2026-11-27",
-        "close_date": "2026-12-01",
-        "allotment_date": "2026-12-02",
-        "listing_date": "2026-12-04",
-        "subscription": "0.8x",
-        "rating": "",
-        "anchor_status": "\u274c",
-        "source_updated": "28-Nov 23:37",
-        "source_url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/"
-      },
       {
         "name": "Foodlink F&B Holdings",
         "exchange": "IPO",
@@ -1383,8 +1351,30 @@ const DASHBOARD_DATA = {
         "subscription": "1.49x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "28-Nov 23:37",
+        "source_updated": "29-Nov 23:37",
         "source_url": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/"
+      },
+      {
+        "name": "Airpro Technology",
+        "exchange": "NSE SME",
+        "category": "SME",
+        "status": "open",
+        "gmp": 1.0,
+        "gmp_pct": 1.01,
+        "issue_price": 99.0,
+        "estimated_listing_price": 100.0,
+        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast. Overall subscription reported at 0.8x.",
+        "issue_size": "\u20b935.64 Cr",
+        "lot_size": 1200,
+        "open_date": "2026-11-27",
+        "close_date": "2026-12-01",
+        "allotment_date": "2026-12-02",
+        "listing_date": "2026-12-04",
+        "subscription": "0.8x",
+        "rating": "",
+        "anchor_status": "\u274c",
+        "source_updated": "29-Nov 23:37",
+        "source_url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/"
       }
     ],
     "upcoming": [
@@ -1407,7 +1397,7 @@ const DASHBOARD_DATA = {
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "28-Nov 23:37",
+        "source_updated": "29-Nov 23:37",
         "source_url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/"
       },
       {
@@ -1429,7 +1419,7 @@ const DASHBOARD_DATA = {
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "28-Nov 23:37",
+        "source_updated": "29-Nov 23:37",
         "source_url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/"
       },
       {
@@ -1451,7 +1441,7 @@ const DASHBOARD_DATA = {
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "28-Nov 23:37",
+        "source_updated": "29-Nov 23:37",
         "source_url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/"
       },
       {
@@ -1459,10 +1449,10 @@ const DASHBOARD_DATA = {
         "exchange": "BSE SME",
         "category": "SME",
         "status": "upcoming",
-        "gmp": 5.0,
-        "gmp_pct": 5.56,
+        "gmp": 3.0,
+        "gmp_pct": 3.33,
         "issue_price": 90.0,
-        "estimated_listing_price": 95.0,
+        "estimated_listing_price": 93.0,
         "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
         "issue_size": "\u20b925.78 Cr",
         "lot_size": 1600,
@@ -1473,7 +1463,7 @@ const DASHBOARD_DATA = {
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "28-Nov 23:37",
+        "source_updated": "29-Nov 23:37",
         "source_url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/"
       },
       {
@@ -1495,7 +1485,7 @@ const DASHBOARD_DATA = {
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "28-Nov 23:37",
+        "source_updated": "29-Nov 23:37",
         "source_url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/"
       },
       {
@@ -1510,14 +1500,14 @@ const DASHBOARD_DATA = {
         "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
         "issue_size": "",
         "lot_size": null,
-        "open_date": null,
-        "close_date": null,
-        "allotment_date": null,
-        "listing_date": null,
+        "open_date": "2026-12-04",
+        "close_date": "2026-12-08",
+        "allotment_date": "2026-12-09",
+        "listing_date": "2026-12-11",
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "28-Nov 5:55",
+        "source_updated": "29-Nov 5:55",
         "source_url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/"
       }
     ]
