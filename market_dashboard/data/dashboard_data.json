@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T03:44:32.655067",
+  "timestamp": "2026-12-06T03:23:32.809092",
   "indices": {
     "nifty50": {
       "value": 25698.9,
@@ -52,33 +52,33 @@
   },
   "commodities": {
     "gold": {
-      "value": 3820.1,
-      "change": 49.2,
-      "change_pct": 1.3,
+      "value": 3783.3,
+      "change": 12.4,
+      "change_pct": 0.33,
       "direction": "positive"
     },
     "silver": {
-      "value": 46.5,
-      "change": 0.57,
-      "change_pct": 1.25,
-      "direction": "positive"
+      "value": 45.68,
+      "change": -0.24,
+      "change_pct": -0.53,
+      "direction": "negative"
     },
     "copper": {
-      "value": 5.68,
-      "change": 0.06,
-      "change_pct": 1.04,
-      "direction": "positive"
+      "value": 5.58,
+      "change": -0.04,
+      "change_pct": -0.71,
+      "direction": "negative"
     },
     "crude": {
-      "value": 83.07,
-      "change": -1.29,
-      "change_pct": -1.53,
+      "value": 83.15,
+      "change": -1.21,
+      "change_pct": -1.43,
       "direction": "negative"
     },
     "naturalgas": {
-      "value": 3.55,
-      "change": -0.11,
-      "change_pct": -2.9,
+      "value": 3.58,
+      "change": -0.07,
+      "change_pct": -2.05,
       "direction": "negative"
     }
   },
@@ -92,6 +92,15 @@
         "low_52w": 177.86,
         "fall_pct": -53.32,
         "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "HINDCOPPER",
+        "sector": "Basic Materials",
+        "old_price": 755.97,
+        "current_price": 405.15,
+        "low_52w": 340.16,
+        "fall_pct": -46.41,
+        "buy_signal": "Strong Buy"
       },
       {
         "symbol": "SUZLON",
@@ -202,12 +211,30 @@
         "buy_signal": "Buy"
       },
       {
+        "symbol": "NCC",
+        "sector": "Industrials",
+        "old_price": 169.16,
+        "current_price": 124.42,
+        "low_52w": 113.5,
+        "fall_pct": -26.45,
+        "buy_signal": "Hold"
+      },
+      {
         "symbol": "ADANIGREEN",
         "sector": "Utilities",
         "old_price": 1631.5,
         "current_price": 1200.0,
         "low_52w": 765.0,
         "fall_pct": -26.45,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "WIPRO",
+        "sector": "Technology",
+        "old_price": 263.22,
+        "current_price": 195.49,
+        "low_52w": 156.79,
+        "fall_pct": -25.73,
         "buy_signal": "Buy"
       },
       {
@@ -236,36 +263,18 @@
         "low_52w": 8.13,
         "fall_pct": -24.38,
         "buy_signal": "Buy"
-      },
-      {
-        "symbol": "ADANIPOWER",
-        "sector": "Utilities",
-        "old_price": 254.2,
-        "current_price": 197.0,
-        "low_52w": 128.1,
-        "fall_pct": -22.5,
-        "buy_signal": "Buy"
-      },
-      {
-        "symbol": "TCS",
-        "sector": "Technology",
-        "old_price": 3269.78,
-        "current_price": 2546.0,
-        "low_52w": 1955.62,
-        "fall_pct": -22.14,
-        "buy_signal": "Buy"
-      },
-      {
-        "symbol": "IOC",
-        "sector": "Energy",
-        "old_price": 184.96,
-        "current_price": 144.31,
-        "low_52w": 124.92,
-        "fall_pct": -21.98,
-        "buy_signal": "Buy"
       }
     ],
     "jan26": [
+      {
+        "symbol": "POLICYBZR",
+        "sector": "Financial Services",
+        "old_price": 1964.2,
+        "current_price": 1206.9,
+        "low_52w": 916.0,
+        "fall_pct": -38.56,
+        "buy_signal": "Strong Buy"
+      },
       {
         "symbol": "COCHINSHIP",
         "sector": "Industrials",
@@ -339,12 +348,30 @@
         "buy_signal": "Buy"
       },
       {
+        "symbol": "NCC",
+        "sector": "Industrials",
+        "old_price": 169.16,
+        "current_price": 124.42,
+        "low_52w": 113.5,
+        "fall_pct": -26.45,
+        "buy_signal": "Hold"
+      },
+      {
         "symbol": "ADANIGREEN",
         "sector": "Utilities",
         "old_price": 1631.5,
         "current_price": 1200.0,
         "low_52w": 765.0,
         "fall_pct": -26.45,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "WIPRO",
+        "sector": "Technology",
+        "old_price": 263.22,
+        "current_price": 195.49,
+        "low_52w": 156.79,
+        "fall_pct": -25.73,
         "buy_signal": "Buy"
       },
       {
@@ -411,43 +438,25 @@
         "buy_signal": "Hold"
       },
       {
-        "symbol": "MPHASIS",
-        "sector": "Technology",
-        "old_price": 2897.32,
-        "current_price": 2368.0,
-        "low_52w": 1960.44,
-        "fall_pct": -18.27,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "COALINDIA",
-        "sector": "Energy",
-        "old_price": 466.69,
-        "current_price": 387.5,
-        "low_52w": 350.06,
-        "fall_pct": -16.97,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "HCLTECH",
-        "sector": "Technology",
-        "old_price": 1713.75,
-        "current_price": 1438.8,
-        "low_52w": 1010.59,
-        "fall_pct": -16.04,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "IREDA",
-        "sector": "Financial Services",
-        "old_price": 147.71,
-        "current_price": 124.54,
-        "low_52w": 98.78,
-        "fall_pct": -15.68,
-        "buy_signal": "Hold"
+        "symbol": "MARUTI",
+        "sector": "Consumer Cyclical",
+        "old_price": 17197.29,
+        "current_price": 13521.0,
+        "low_52w": 10985.0,
+        "fall_pct": -21.38,
+        "buy_signal": "Buy"
       }
     ],
     "may25": [
+      {
+        "symbol": "HUDCO",
+        "sector": "Financial Services",
+        "old_price": 230.31,
+        "current_price": 151.14,
+        "low_52w": 140.68,
+        "fall_pct": -34.37,
+        "buy_signal": "Hold"
+      },
       {
         "symbol": "PFC",
         "sector": "Financial Services",
@@ -476,12 +485,30 @@
         "buy_signal": "Buy"
       },
       {
+        "symbol": "NCC",
+        "sector": "Industrials",
+        "old_price": 169.16,
+        "current_price": 124.42,
+        "low_52w": 113.5,
+        "fall_pct": -26.45,
+        "buy_signal": "Hold"
+      },
+      {
         "symbol": "ADANIGREEN",
         "sector": "Utilities",
         "old_price": 1631.5,
         "current_price": 1200.0,
         "low_52w": 765.0,
         "fall_pct": -26.45,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "WIPRO",
+        "sector": "Technology",
+        "old_price": 263.22,
+        "current_price": 195.49,
+        "low_52w": 156.79,
+        "fall_pct": -25.73,
         "buy_signal": "Buy"
       },
       {
@@ -548,12 +575,39 @@
         "buy_signal": "Hold"
       },
       {
+        "symbol": "MARUTI",
+        "sector": "Consumer Cyclical",
+        "old_price": 17197.29,
+        "current_price": 13521.0,
+        "low_52w": 10985.0,
+        "fall_pct": -21.38,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "NTPC",
+        "sector": "Utilities",
+        "old_price": 406.09,
+        "current_price": 322.0,
+        "low_52w": 289.28,
+        "fall_pct": -20.71,
+        "buy_signal": "Buy"
+      },
+      {
         "symbol": "MPHASIS",
         "sector": "Technology",
         "old_price": 2897.32,
         "current_price": 2368.0,
         "low_52w": 1960.44,
         "fall_pct": -18.27,
+        "buy_signal": "Hold"
+      },
+      {
+        "symbol": "POWERGRID",
+        "sector": "Utilities",
+        "old_price": 319.73,
+        "current_price": 261.55,
+        "low_52w": 239.52,
+        "fall_pct": -18.2,
         "buy_signal": "Hold"
       },
       {
@@ -566,70 +620,43 @@
         "buy_signal": "Hold"
       },
       {
-        "symbol": "HCLTECH",
-        "sector": "Technology",
-        "old_price": 1713.75,
-        "current_price": 1438.8,
-        "low_52w": 1010.59,
-        "fall_pct": -16.04,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "IREDA",
-        "sector": "Financial Services",
-        "old_price": 147.71,
-        "current_price": 124.54,
-        "low_52w": 98.78,
-        "fall_pct": -15.68,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "PAYTM",
-        "sector": "Technology",
-        "old_price": 1960.0,
-        "current_price": 1745.0,
-        "low_52w": 930.6,
-        "fall_pct": -10.97,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "NHPC",
-        "sector": "Utilities",
-        "old_price": 86.59,
-        "current_price": 78.35,
-        "low_52w": 68.79,
-        "fall_pct": -9.52,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "BSE",
-        "sector": "Financial Services",
-        "old_price": 4435.12,
-        "current_price": 4121.4,
-        "low_52w": 2523.35,
-        "fall_pct": -7.07,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "NCC",
-        "sector": "Industrials",
-        "old_price": 169.16,
-        "current_price": NaN,
-        "low_52w": 113.5,
-        "fall_pct": NaN,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "HINDCOPPER",
-        "sector": "Basic Materials",
-        "old_price": 755.97,
-        "current_price": NaN,
-        "low_52w": 340.16,
-        "fall_pct": NaN,
+        "symbol": "RELIANCE",
+        "sector": "Energy",
+        "old_price": 1604.38,
+        "current_price": 1341.6,
+        "low_52w": 1152.2,
+        "fall_pct": -16.38,
         "buy_signal": "Hold"
       }
     ],
     "jan25": [
+      {
+        "symbol": "ADANIGREEN",
+        "sector": "Utilities",
+        "old_price": 1631.5,
+        "current_price": 1200.0,
+        "low_52w": 765.0,
+        "fall_pct": -26.45,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "WIPRO",
+        "sector": "Technology",
+        "old_price": 263.22,
+        "current_price": 195.49,
+        "low_52w": 156.79,
+        "fall_pct": -25.73,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "BPCL",
+        "sector": "Energy",
+        "old_price": 391.65,
+        "current_price": 292.4,
+        "low_52w": 266.6,
+        "fall_pct": -25.34,
+        "buy_signal": "Buy"
+      },
       {
         "symbol": "ONGC",
         "sector": "Energy",
@@ -685,6 +712,24 @@
         "buy_signal": "Hold"
       },
       {
+        "symbol": "MARUTI",
+        "sector": "Consumer Cyclical",
+        "old_price": 17197.29,
+        "current_price": 13521.0,
+        "low_52w": 10985.0,
+        "fall_pct": -21.38,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "NTPC",
+        "sector": "Utilities",
+        "old_price": 406.09,
+        "current_price": 322.0,
+        "low_52w": 289.28,
+        "fall_pct": -20.71,
+        "buy_signal": "Buy"
+      },
+      {
         "symbol": "MPHASIS",
         "sector": "Technology",
         "old_price": 2897.32,
@@ -694,12 +739,30 @@
         "buy_signal": "Hold"
       },
       {
+        "symbol": "POWERGRID",
+        "sector": "Utilities",
+        "old_price": 319.73,
+        "current_price": 261.55,
+        "low_52w": 239.52,
+        "fall_pct": -18.2,
+        "buy_signal": "Hold"
+      },
+      {
         "symbol": "COALINDIA",
         "sector": "Energy",
         "old_price": 466.69,
         "current_price": 387.5,
         "low_52w": 350.06,
         "fall_pct": -16.97,
+        "buy_signal": "Hold"
+      },
+      {
+        "symbol": "RELIANCE",
+        "sector": "Energy",
+        "old_price": 1604.38,
+        "current_price": 1341.6,
+        "low_52w": 1152.2,
+        "fall_pct": -16.38,
         "buy_signal": "Hold"
       },
       {
@@ -721,93 +784,30 @@
         "buy_signal": "Hold"
       },
       {
-        "symbol": "PAYTM",
-        "sector": "Technology",
-        "old_price": 1960.0,
-        "current_price": 1745.0,
-        "low_52w": 930.6,
-        "fall_pct": -10.97,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "NHPC",
-        "sector": "Utilities",
-        "old_price": 86.59,
-        "current_price": 78.35,
-        "low_52w": 68.79,
-        "fall_pct": -9.52,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "BSE",
-        "sector": "Financial Services",
-        "old_price": 4435.12,
-        "current_price": 4121.4,
-        "low_52w": 2523.35,
-        "fall_pct": -7.07,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "NCC",
-        "sector": "Industrials",
-        "old_price": 169.16,
-        "current_price": NaN,
-        "low_52w": 113.5,
-        "fall_pct": NaN,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "HINDCOPPER",
-        "sector": "Basic Materials",
-        "old_price": 755.97,
-        "current_price": NaN,
-        "low_52w": 340.16,
-        "fall_pct": NaN,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "WIPRO",
-        "sector": "Technology",
-        "old_price": 263.22,
-        "current_price": NaN,
-        "low_52w": 156.79,
-        "fall_pct": NaN,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "NTPC",
-        "sector": "Utilities",
-        "old_price": 406.09,
-        "current_price": 322.0,
-        "low_52w": 289.28,
-        "fall_pct": -20.71,
-        "buy_signal": "Buy"
-      },
-      {
-        "symbol": "POWERGRID",
-        "sector": "Utilities",
-        "old_price": 319.73,
-        "current_price": 261.55,
-        "low_52w": 239.52,
-        "fall_pct": -18.2,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "RELIANCE",
-        "sector": "Energy",
-        "old_price": 1604.38,
-        "current_price": 1341.6,
-        "low_52w": 1152.2,
-        "fall_pct": -16.38,
-        "buy_signal": "Hold"
-      },
-      {
         "symbol": "HDFCBANK",
         "sector": "Financial Services",
         "old_price": 991.6,
         "current_price": 862.1,
         "low_52w": 669.2,
         "fall_pct": -13.06,
+        "buy_signal": "Hold"
+      },
+      {
+        "symbol": "DELHIVERY",
+        "sector": "Industrials",
+        "old_price": 524.0,
+        "current_price": 459.75,
+        "low_52w": 364.65,
+        "fall_pct": -12.26,
+        "buy_signal": "Hold"
+      },
+      {
+        "symbol": "PAYTM",
+        "sector": "Technology",
+        "old_price": 1960.0,
+        "current_price": 1745.0,
+        "low_52w": 930.6,
+        "fall_pct": -10.97,
         "buy_signal": "Hold"
       }
     ]
@@ -826,6 +826,20 @@
         "upside_pct": 25,
         "signal": "Strong Buy",
         "reason": "Large deal momentum",
+        "timeframe": "3-6 months"
+      },
+      {
+        "symbol": "WIPRO",
+        "sector": "IT",
+        "current_price": 195.49,
+        "high_52w": 263.22,
+        "low_52w": 156.79,
+        "fall_pct": -25.73,
+        "rsi": 51.1,
+        "target_price": 244.36,
+        "upside_pct": 25,
+        "signal": "Strong Buy",
+        "reason": "Margin recovery focus",
         "timeframe": "3-6 months"
       },
       {
@@ -899,6 +913,20 @@
         "timeframe": "3-6 months"
       },
       {
+        "symbol": "MARUTI",
+        "sector": "Auto",
+        "current_price": 13521.0,
+        "high_52w": 17197.29,
+        "low_52w": 10985.0,
+        "fall_pct": -21.38,
+        "rsi": 61.5,
+        "target_price": 15954.78,
+        "upside_pct": 18,
+        "signal": "Buy",
+        "reason": "SUV portfolio expansion",
+        "timeframe": "3-6 months"
+      },
+      {
         "symbol": "COALINDIA",
         "sector": "Mining",
         "current_price": 387.5,
@@ -924,34 +952,6 @@
         "upside_pct": 18,
         "signal": "Buy",
         "reason": "Debt restructuring risk",
-        "timeframe": "3-6 months"
-      },
-      {
-        "symbol": "HDFCBANK",
-        "sector": "Banking",
-        "current_price": 862.1,
-        "high_52w": 991.6,
-        "low_52w": 669.2,
-        "fall_pct": -13.06,
-        "rsi": 66.8,
-        "target_price": 965.55,
-        "upside_pct": 12,
-        "signal": "Buy",
-        "reason": "Strong fundamentals, market leader",
-        "timeframe": "3-6 months"
-      },
-      {
-        "symbol": "M&M",
-        "sector": "Auto",
-        "current_price": 3385.0,
-        "high_52w": 3799.99,
-        "low_52w": 2744.3,
-        "fall_pct": -10.92,
-        "rsi": 54.3,
-        "target_price": 3791.2,
-        "upside_pct": 12,
-        "signal": "Buy",
-        "reason": "Farm + auto strength",
         "timeframe": "3-6 months"
       }
     ],
@@ -1035,19 +1035,6 @@
         "reason": "Corporate banking recovery"
       },
       {
-        "symbol": "WIPRO",
-        "sector": "IT",
-        "current_price": NaN,
-        "high_52w": 263.22,
-        "low_52w": 156.79,
-        "fall_pct": NaN,
-        "rsi": 44.4,
-        "risk_level": "Low",
-        "downside_pct": 8,
-        "signal": "Hold",
-        "reason": "Margin recovery focus"
-      },
-      {
         "symbol": "TECHM",
         "sector": "IT",
         "current_price": 913.9,
@@ -1059,23 +1046,36 @@
         "downside_pct": 8,
         "signal": "Hold",
         "reason": "5G and enterprise growth"
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "sector": "Finance",
+        "current_price": 1060.5,
+        "high_52w": 1176.4,
+        "low_52w": 783.09,
+        "fall_pct": -9.85,
+        "rsi": 39.0,
+        "risk_level": "Low",
+        "downside_pct": 8,
+        "signal": "Hold",
+        "reason": "Consumer lending growth"
       }
     ]
   },
   "fii_dii": {
     "last_sessions": [
       {
-        "date": "05 Dec 2026",
+        "date": "06 Dec 2026",
         "fii_net": 672.09,
         "dii_net": 410.05
       },
       {
-        "date": "04 Dec 2026",
+        "date": "05 Dec 2026",
         "fii_net": -1711.19,
         "dii_net": 955.9
       },
       {
-        "date": "03 Dec 2026",
+        "date": "04 Dec 2026",
         "fii_net": -2811.97,
         "dii_net": 4168.17
       }
@@ -1092,17 +1092,17 @@
   "market_outlook": {
     "sentiment": "NEUTRAL",
     "badge_class": "neutral",
-    "summary": "\u26fd Crude oil down 1.5% - positive for India (import dependent). \ud83c\udf0f US markets weak: Dow -0.8%, NASDAQ -2.4%",
+    "summary": "\u26fd Crude oil down 1.4% - positive for India (import dependent). \ud83c\udf0f US markets weak: Dow -0.8%, NASDAQ -2.4%",
     "vix": {
       "value": 15.06,
       "change_pct": -1.63
     },
     "crude": {
-      "value": 83.07,
-      "change_pct": -1.53
+      "value": 83.15,
+      "change_pct": -1.43
     },
     "reasons": [
-      "\u26fd Crude oil down 1.5% - positive for India (import dependent)",
+      "\u26fd Crude oil down 1.4% - positive for India (import dependent)",
       "\ud83c\udf0f US markets weak: Dow -0.8%, NASDAQ -2.4%"
     ],
     "factors": [
@@ -1114,8 +1114,8 @@
       },
       {
         "icon": "\u26fd",
-        "label": "Crude $83.07",
-        "sublabel": "-1.5%",
+        "label": "Crude $83.15",
+        "sublabel": "-1.4%",
         "status": "positive"
       },
       {
@@ -1158,10 +1158,18 @@
   "news": {
     "top_stories": [
       {
-        "headline": "Silver ETFs plunge over 4%, gold ETFs fall nearly 1% as bullion prices tumble ahead of US jobs data",
+        "headline": "Chartist Talk: Are fresh highs more likely than a deeper correction? Sudeep Shah picks Groww, Coforge for next week",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/silver-etfs-plunge-over-4-gold-etfs-fall-nearly-1-as-bullion-prices-tumble-ahead-of-us-jobs-data-14096035.html",
-        "sentiment": "negative",
+        "url": "https://www.moneycontrol.com/news/business/markets/chartist-talk-are-fresh-highs-more-likely-than-a-deeper-correction-sudeep-shah-picks-groww-coforge-for-next-week-14096899.html",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "general"
+      },
+      {
+        "headline": "Govt confident of meeting 4.3% fiscal deficit target despite oil shock, higher subsidy burden",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/govt-confident-of-meeting-4-3-fiscal-deficit-target-despite-oil-shock-higher-subsidy-burden-14096777.html",
+        "sentiment": "positive",
         "stocks": [],
         "category": "general"
       },
@@ -1188,30 +1196,36 @@
         "sentiment": "positive",
         "stocks": [],
         "category": "general"
-      },
-      {
-        "headline": "Tata Chemicals shares rise up to 7.5% as report says Tata Sons creates IPO taskforce",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/tata-chemicals-shares-rise-up-to-7-5-as-report-says-tata-sons-creates-ipo-taskforce-14096105.html",
-        "sentiment": "positive",
-        "stocks": [
-          "TATA"
-        ],
-        "category": "general"
       }
     ],
     "earnings": [
       {
-        "headline": "Nasdaq futures crash up to 3% as AI jitters return after OpenAI falls short of revenue targets",
+        "headline": "Bitcoin faces a new reckoning: Quantum computing fears, $30 billion in ETF losses and nervous investors",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/nasdaq-futures-crash-up-to-3-as-ai-jitters-return-after-openai-falls-short-of-revenue-targets-14095945.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/bitcoin-faces-a-new-reckoning-quantum-computing-fears-30-billion-in-etf-losses-and-nervous-investors-14096844.html",
         "sentiment": "negative",
+        "stocks": [],
+        "category": "earnings"
+      },
+      {
+        "headline": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
+        "sentiment": "positive",
         "stocks": [],
         "category": "earnings"
       }
     ],
     "orders": [],
     "regulatory": [
+      {
+        "headline": "Markets end higher amid volatility; RBI rate hike, rupee volatility keep investors on edge",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/photos/business/markets/markets-end-higher-amid-volatility-rbi-rate-hike-rupee-volatility-keep-investors-on-edge-14096559.html",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "regulatory"
+      },
       {
         "headline": "RBI accelerates tightening cycle as inflation risks intensify; price stability takes centre stage amid strong economic growth",
         "source": "MoneyControl",
@@ -1237,17 +1251,9 @@
         "category": "regulatory"
       },
       {
-        "headline": "Sebi to prosecute Avadhut Sathe, academy for non-compliance",
+        "headline": "Where to invest as RBI signals more rate hikes? Jefferies picks banks and large-caps",
         "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-prosecute-avadhut-sathe-academy-for-non-compliance/articleshow/136469875.cms",
-        "sentiment": "negative",
-        "stocks": [],
-        "category": "regulatory"
-      },
-      {
-        "headline": "IDFC First Bank clears Rs 7,500 crore fundraise, ADIA leads investment",
-        "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/idfc-first-bank-clears-rs-7500-crore-fundraise-adia-leads-investment/articleshow/136469156.cms",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/where-to-invest-as-rbi-signals-more-rate-hikes-jefferies-picks-banks-and-large-caps/articleshow/136472195.cms",
         "sentiment": "neutral",
         "stocks": [],
         "category": "regulatory"
@@ -1301,7 +1307,7 @@
   "ipos": {
     "source": "InvestorGain",
     "source_url": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-    "fetched_at": "2026-12-05T09:14:50.863557+05:30",
+    "fetched_at": "2026-12-06T08:53:58.697521+05:30",
     "disclaimer": "Grey market premium is unofficial, unregulated and indicative only. It does not guarantee listing gains or represent investment advice.",
     "open": [
       {
@@ -1309,10 +1315,10 @@
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "open",
-        "gmp": 225.0,
-        "gmp_pct": 34.25,
+        "gmp": 228.0,
+        "gmp_pct": 34.7,
         "issue_price": 657.0,
-        "estimated_listing_price": 882.0,
+        "estimated_listing_price": 885.0,
         "market_read": "Strong positive GMP snapshot, but grey-market quotes are unofficial and can reverse. Overall subscription reported at 2.35x.",
         "issue_size": "\u20b92830.79 Cr",
         "lot_size": 22,
@@ -1323,7 +1329,7 @@
         "subscription": "2.35x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/"
       },
       {
@@ -1331,10 +1337,10 @@
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "open",
-        "gmp": 28.0,
-        "gmp_pct": 4.36,
+        "gmp": 32.0,
+        "gmp_pct": 4.98,
         "issue_price": 642.0,
-        "estimated_listing_price": 670.0,
+        "estimated_listing_price": 674.0,
         "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast. Overall subscription reported at 0.15x.",
         "issue_size": "\u20b9550.00 Cr",
         "lot_size": 23,
@@ -1345,7 +1351,7 @@
         "subscription": "0.15x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/"
       },
       {
@@ -1367,7 +1373,7 @@
         "subscription": "3.6x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/"
       },
       {
@@ -1375,10 +1381,10 @@
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "open",
-        "gmp": 15.0,
-        "gmp_pct": 3.17,
+        "gmp": 14.0,
+        "gmp_pct": 2.96,
         "issue_price": 473.0,
-        "estimated_listing_price": 488.0,
+        "estimated_listing_price": 487.0,
         "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast. Overall subscription reported at 0.08x.",
         "issue_size": "\u20b91112.60 Cr",
         "lot_size": 31,
@@ -1389,7 +1395,7 @@
         "subscription": "0.08x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/"
       },
       {
@@ -1411,7 +1417,7 @@
         "subscription": "0.15x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/"
       },
       {
@@ -1433,7 +1439,7 @@
         "subscription": "0.25x",
         "rating": "",
         "anchor_status": "\u274c",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/"
       }
     ],
@@ -1443,10 +1449,10 @@
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "upcoming",
-        "gmp": 30.0,
-        "gmp_pct": 12.5,
+        "gmp": 29.0,
+        "gmp_pct": 12.08,
         "issue_price": 240.0,
-        "estimated_listing_price": 270.0,
+        "estimated_listing_price": 269.0,
         "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
         "issue_size": "\u20b9153.50 Cr",
         "lot_size": 60,
@@ -1457,7 +1463,7 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/"
       },
       {
@@ -1465,10 +1471,10 @@
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "upcoming",
-        "gmp": 16.0,
-        "gmp_pct": 10.53,
+        "gmp": 17.0,
+        "gmp_pct": 11.18,
         "issue_price": 152.0,
-        "estimated_listing_price": 168.0,
+        "estimated_listing_price": 169.0,
         "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
         "issue_size": "\u20b9281.20 Cr",
         "lot_size": 98,
@@ -1479,7 +1485,7 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/"
       },
       {
@@ -1501,52 +1507,8 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u274c",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/"
-      },
-      {
-        "name": "Milestone Gears",
-        "exchange": "IPO",
-        "category": "Mainboard",
-        "status": "upcoming",
-        "gmp": 10.0,
-        "gmp_pct": 4.5,
-        "issue_price": 222.0,
-        "estimated_listing_price": 232.0,
-        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
-        "issue_size": "\u20b9975.00 Cr",
-        "lot_size": 67,
-        "open_date": "2026-12-08",
-        "close_date": "2026-12-10",
-        "allotment_date": "2026-12-11",
-        "listing_date": "2026-12-15",
-        "subscription": "-",
-        "rating": "",
-        "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
-        "source_url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/"
-      },
-      {
-        "name": "InCred Holdings",
-        "exchange": "IPO",
-        "category": "Mainboard",
-        "status": "upcoming",
-        "gmp": 4.0,
-        "gmp_pct": 3.08,
-        "issue_price": 130.0,
-        "estimated_listing_price": 134.0,
-        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
-        "issue_size": "\u20b91494.05 Cr",
-        "lot_size": 115,
-        "open_date": "2026-12-09",
-        "close_date": "2026-12-11",
-        "allotment_date": "2026-12-14",
-        "listing_date": "2026-12-16",
-        "subscription": "-",
-        "rating": "",
-        "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
-        "source_url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/"
       },
       {
         "name": "Shreyas Fabtech",
@@ -1567,21 +1529,21 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/"
       },
       {
-        "name": "Aditya Creative Ornaments",
-        "exchange": "NSE SME",
-        "category": "SME",
+        "name": "InCred Holdings",
+        "exchange": "IPO",
+        "category": "Mainboard",
         "status": "upcoming",
-        "gmp": null,
-        "gmp_pct": null,
-        "issue_price": 106.0,
-        "estimated_listing_price": null,
-        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
-        "issue_size": "\u20b955.08 Cr",
-        "lot_size": 1200,
+        "gmp": 3.0,
+        "gmp_pct": 2.31,
+        "issue_price": 130.0,
+        "estimated_listing_price": 133.0,
+        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
+        "issue_size": "\u20b91494.05 Cr",
+        "lot_size": 115,
         "open_date": "2026-12-09",
         "close_date": "2026-12-11",
         "allotment_date": "2026-12-14",
@@ -1589,19 +1551,19 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:31",
-        "source_url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/"
+        "source_updated": "6-Dec 7:37",
+        "source_url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/"
       },
       {
         "name": "Veritas Finance",
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "upcoming",
-        "gmp": null,
-        "gmp_pct": null,
+        "gmp": 7.0,
+        "gmp_pct": 1.99,
         "issue_price": 351.0,
-        "estimated_listing_price": null,
-        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
+        "estimated_listing_price": 358.0,
+        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
         "issue_size": "\u20b91183.57 Cr",
         "lot_size": 42,
         "open_date": "2026-12-09",
@@ -1611,8 +1573,52 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:30",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/"
+      },
+      {
+        "name": "Milestone Gears",
+        "exchange": "IPO",
+        "category": "Mainboard",
+        "status": "upcoming",
+        "gmp": 4.0,
+        "gmp_pct": 1.8,
+        "issue_price": 222.0,
+        "estimated_listing_price": 226.0,
+        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
+        "issue_size": "\u20b9975.00 Cr",
+        "lot_size": 67,
+        "open_date": "2026-12-08",
+        "close_date": "2026-12-10",
+        "allotment_date": "2026-12-11",
+        "listing_date": "2026-12-15",
+        "subscription": "-",
+        "rating": "",
+        "anchor_status": "\u2705",
+        "source_updated": "6-Dec 7:37",
+        "source_url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/"
+      },
+      {
+        "name": "Social Worth Technologies",
+        "exchange": "IPO",
+        "category": "Mainboard",
+        "status": "upcoming",
+        "gmp": null,
+        "gmp_pct": null,
+        "issue_price": null,
+        "estimated_listing_price": null,
+        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
+        "issue_size": "",
+        "lot_size": null,
+        "open_date": "2026-12-10",
+        "close_date": "2026-12-14",
+        "allotment_date": "2026-12-15",
+        "listing_date": "2026-12-17",
+        "subscription": "-",
+        "rating": "",
+        "anchor_status": "\u2705",
+        "source_updated": "6-Dec 5:55",
+        "source_url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/"
       },
       {
         "name": "Sobo Films Holdings",
@@ -1633,8 +1639,30 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u274c",
-        "source_updated": "5-Dec 7:34",
+        "source_updated": "6-Dec 7:35",
         "source_url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/"
+      },
+      {
+        "name": "Aditya Creative Ornaments",
+        "exchange": "NSE SME",
+        "category": "SME",
+        "status": "upcoming",
+        "gmp": null,
+        "gmp_pct": null,
+        "issue_price": 106.0,
+        "estimated_listing_price": null,
+        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
+        "issue_size": "\u20b955.08 Cr",
+        "lot_size": 1200,
+        "open_date": "2026-12-09",
+        "close_date": "2026-12-11",
+        "allotment_date": "2026-12-14",
+        "listing_date": "2026-12-16",
+        "subscription": "-",
+        "rating": "",
+        "anchor_status": "\u2705",
+        "source_updated": "6-Dec 7:37",
+        "source_url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/"
       },
       {
         "name": "Mother Agri Food",
@@ -1655,7 +1683,7 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:32",
         "source_url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/"
       },
       {
@@ -1677,7 +1705,7 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u274c",
-        "source_updated": "5-Dec 7:37",
+        "source_updated": "6-Dec 7:37",
         "source_url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/"
       }
     ]
