@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T11:41:06.343688",
+  "timestamp": "2026-12-12T11:56:28.542417",
   "indices": {
     "nifty50": {
       "value": 25921.8,
@@ -8,9 +8,9 @@
       "direction": "positive"
     },
     "sensex": {
-      "value": 84623.56,
-      "change": 783.79,
-      "change_pct": 0.93,
+      "value": 84605.19,
+      "change": 765.41,
+      "change_pct": 0.91,
       "direction": "positive"
     },
     "niftybank": {
@@ -20,66 +20,66 @@
       "direction": "positive"
     },
     "niftyit": {
-      "value": 34191.6,
-      "change": -303.5,
+      "value": 34191.65,
+      "change": -303.45,
       "change_pct": -0.88,
       "direction": "negative"
     },
     "vix": {
       "value": 14.85,
-      "change": 0.32,
-      "change_pct": 2.24,
+      "change": 0.33,
+      "change_pct": 2.27,
       "direction": "positive"
     },
     "dow": {
-      "value": 49148.59,
-      "change": -1586.58,
-      "change_pct": -3.13,
+      "value": 48993.88,
+      "change": -154.71,
+      "change_pct": -0.31,
       "direction": "negative"
     },
     "nasdaq": {
-      "value": 23334.34,
-      "change": -729.04,
-      "change_pct": -3.03,
-      "direction": "negative"
+      "value": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09,
+      "direction": "positive"
     },
     "usdinr": {
       "value": 92.42,
-      "change": -0.08,
-      "change_pct": -0.08,
+      "change": -0.33,
+      "change_pct": -0.35,
       "direction": "negative"
     }
   },
   "commodities": {
     "gold": {
-      "value": 3753.3,
-      "change": 7.5,
-      "change_pct": 0.2,
-      "direction": "positive"
+      "value": 3743.7,
+      "change": -2.1,
+      "change_pct": -0.06,
+      "direction": "negative"
     },
     "silver": {
-      "value": 44.19,
-      "change": 0.29,
-      "change_pct": 0.67,
-      "direction": "positive"
+      "value": 43.29,
+      "change": -0.61,
+      "change_pct": -1.39,
+      "direction": "negative"
     },
     "copper": {
-      "value": 5.54,
-      "change": 0.06,
-      "change_pct": 1.17,
-      "direction": "positive"
+      "value": 5.39,
+      "change": -0.09,
+      "change_pct": -1.57,
+      "direction": "negative"
     },
     "crude": {
-      "value": 77.55,
-      "change": -4.36,
-      "change_pct": -5.32,
+      "value": 77.2,
+      "change": -4.71,
+      "change_pct": -5.75,
       "direction": "negative"
     },
     "naturalgas": {
-      "value": 4.07,
-      "change": 0.1,
-      "change_pct": 2.47,
-      "direction": "positive"
+      "value": 3.97,
+      "change": -0.0,
+      "change_pct": -0.08,
+      "direction": "negative"
     }
   },
   "screener": {
@@ -1065,17 +1065,17 @@
   "fii_dii": {
     "last_sessions": [
       {
-        "date": "11 Dec 2026",
+        "date": "12 Dec 2026",
         "fii_net": 672.09,
         "dii_net": 410.05
       },
       {
-        "date": "10 Dec 2026",
+        "date": "11 Dec 2026",
         "fii_net": -1711.19,
         "dii_net": 955.9
       },
       {
-        "date": "09 Dec 2026",
+        "date": "10 Dec 2026",
         "fii_net": -2811.97,
         "dii_net": 4168.17
       }
@@ -1090,48 +1090,48 @@
     }
   },
   "market_outlook": {
-    "sentiment": "NEUTRAL",
-    "badge_class": "neutral",
-    "summary": "\u26fd Crude oil down 5.3% - positive for India (import dependent). \ud83c\udf0f US markets weak: Dow -3.1%, NASDAQ -3.0%",
+    "sentiment": "BULLISH",
+    "badge_class": "bullish",
+    "summary": "\u26fd Crude oil down 5.8% - positive for India (import dependent). \ud83c\udf0f US markets positive: Dow -0.3%, NASDAQ +1.1%",
     "vix": {
       "value": 14.85,
-      "change_pct": 2.24
+      "change_pct": 2.27
     },
     "crude": {
-      "value": 77.55,
-      "change_pct": -5.32
+      "value": 77.2,
+      "change_pct": -5.75
     },
     "reasons": [
-      "\u26fd Crude oil down 5.3% - positive for India (import dependent)",
-      "\ud83c\udf0f US markets weak: Dow -3.1%, NASDAQ -3.0%"
+      "\u26fd Crude oil down 5.8% - positive for India (import dependent)",
+      "\ud83c\udf0f US markets positive: Dow -0.3%, NASDAQ +1.1%"
     ],
     "factors": [
       {
         "icon": "\ud83d\udcc8",
         "label": "VIX 14.85",
-        "sublabel": "+2.2%",
+        "sublabel": "+2.3%",
         "status": "neutral"
       },
       {
         "icon": "\u26fd",
-        "label": "Crude $77.55",
-        "sublabel": "-5.3%",
+        "label": "Crude $77.20",
+        "sublabel": "-5.8%",
         "status": "positive"
       },
       {
         "icon": "\ud83c\uddfa\ud83c\uddf8",
-        "label": "Dow -3.1%",
+        "label": "Dow -0.3%",
         "sublabel": "US Markets",
         "status": "negative"
       },
       {
         "icon": "\ud83d\udcca",
-        "label": "NASDAQ -3.0%",
+        "label": "NASDAQ +1.1%",
         "sublabel": "Tech Sentiment",
-        "status": "negative"
+        "status": "positive"
       }
     ],
-    "score": 2
+    "score": 5
   },
   "predictions": [
     {
@@ -1140,9 +1140,9 @@
       "reason": "Lower crude costs benefit refining; Jio/retail growth"
     },
     {
-      "symbol": "TCS",
-      "direction": "DOWN",
-      "reason": "Tech sector weakness affects sentiment"
+      "symbol": "INFY",
+      "direction": "UP",
+      "reason": "NASDAQ +1.1%, positive for IT sentiment"
     },
     {
       "symbol": "HDFCBANK",
@@ -1158,41 +1158,41 @@
   "news": {
     "top_stories": [
       {
-        "headline": "As AI goes on a borrowing binge, credit markets aren\u2019t waiting for downgrades",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/as-ai-goes-on-a-borrowing-binge-credit-markets-aren-t-waiting-for-downgrades-14101677.html",
-        "sentiment": "negative",
-        "stocks": [],
-        "category": "general"
-      },
-      {
-        "headline": "Technical View: 26,150 seen as key resistance for Nifty to cross all-time high, say analysts",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/technical-view-26-150-seen-as-key-resistance-for-nifty-to-cross-all-time-high-say-analysts-14101923.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "general"
-      },
-      {
-        "headline": "Atomberg Tech IPO fully subscribed on Day 1 as retail demand surges to over 2x",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/ipo/atomberg-tech-ipo-sees-robust-demand-on-day-1-as-retail-portion-fully-booked-issue-subscribed-50-so-far-14101596.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "general"
-      },
-      {
-        "headline": "Brent slips below $88 per barrel: BPCL, Apollo Tyres, other crude-sensitive shares rise up to 4%",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/brent-slips-below-88-per-barrel-bpcl-apollo-tyres-other-crude-sensitive-shares-rise-up-to-4-14101523.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "general"
-      },
-      {
-        "headline": "Bitcoin down 68% from peak, gold near $3,600: Where is Jefferies' Chris Wood placing his bets?",
+        "headline": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month",
         "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/bitcoin-down-68-from-peak-gold-near-3600-where-is-jefferies-chris-wood-placing-his-bets/articleshow/136644548.cms",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "general"
+      },
+      {
+        "headline": "Stock Watch: 5 unique stocks held by a single mutual fund in November gain up to 119% in FY27",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/stock-watch-5-unique-stocks-held-by-a-single-mutual-fund-in-november-gain-up-to-119-in-fy27/slideshow/136677398.cms",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "general"
+      },
+      {
+        "headline": "Concurrent Gainers: 7 stocks that gain for 5 days in a row",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-7-stocks-that-gain-for-5-days-in-a-row/slideshow/136676617.cms",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "general"
+      },
+      {
+        "headline": "6 themes, 20 multibagger stocks with gains of up to 410% in 2026; do you own any?",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-themes-20-multibagger-stocks-with-gains-of-up-to-410-in-2026-do-you-own-any/slideshow/136674706.cms",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "general"
+      },
+      {
+        "headline": "Retail investors give SAIL OFS a miss; issue subscribed 16.5%",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-investors-give-sail-ofs-a-miss-issue-subscribed-16-5/articleshow/136672203.cms",
         "sentiment": "negative",
         "stocks": [],
         "category": "general"
@@ -1200,88 +1200,35 @@
     ],
     "earnings": [
       {
-        "headline": "Kalyan Jewellers, Titan Company, PC Jeweller, among others tumble up to 8% as gold extends losses",
+        "headline": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
         "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-titan-company-pc-jeweller-among-others-tumble-up-to-8-as-gold-extends-losses/articleshow/136648494.cms",
-        "sentiment": "negative",
-        "stocks": [
-          "TITAN"
-        ],
-        "category": "earnings"
-      },
-      {
-        "headline": "UBS hikes Meesho target price by 31% as EBITDA breakeven approaches. Time to buy the stock?",
-        "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/ubs-hikes-meesho-target-price-by-31-as-ebitda-breakeven-approaches-time-to-buy-the-stock/articleshow/136648858.cms",
-        "sentiment": "neutral",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
+        "sentiment": "positive",
         "stocks": [],
         "category": "earnings"
       }
     ],
-    "orders": [
-      {
-        "headline": "Highway Infra shares rise up to 5% on bagging Rs 108 crore toll collection contract",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/highway-infra-shares-rise-up-to-5-on-bagging-rs-108-crore-toll-collection-contract-14101761.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "orders"
-      },
-      {
-        "headline": "PTC Industries shares rally 3% after completing 5,000 TPA titanium recycling furnace installation, secures IAF project for 1,000-kg aerial bomb",
-        "source": "Economic Times",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/ptc-industries-shares-rally-3-after-completing-5000-tpa-titanium-recycling-furnace-installation-secures-iaf-project-for-1000-kg-aerial-bomb/articleshow/136644372.cms",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "orders"
-      }
-    ],
+    "orders": [],
     "regulatory": [
       {
-        "headline": "Taking Stock: Sensex rallies 766 pts, Nifty above 25,900 as auto, banking stocks lead recovery",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/taking-stock-sensex-rallies-766-pts-nifty-above-25-900-as-auto-banking-stocks-lead-recovery-14101825.html",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "regulatory"
-      },
-      {
-        "headline": "Bank Nifty rallies 1% to trade above 64,500; Axis, HDFC Bank lead gains: What lies ahead?",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/bank-nifty-rallies-1-to-trade-above-64-500-axis-hdfc-bank-lead-gains-what-lies-ahead-14101853.html",
-        "sentiment": "positive",
-        "stocks": [
-          "AXIS",
-          "HDFC"
-        ],
-        "category": "regulatory"
-      },
-      {
-        "headline": "Navi IPO: RBI action, earlier ED proceedings against promoter Sachin Bansal and payment fraud among key risks flagged in DRHP",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/technology/navi-ipo-rbi-action-earlier-ed-proceedings-against-promoter-sachin-bansal-and-payment-fraud-among-key-risks-flagged-in-drhp-article-14101736.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "regulatory"
-      },
-      {
-        "headline": "SEBI probing SpiceJet over possible disclosure violations, sources say",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/sebi-probing-spicejet-over-possible-disclosure-violations-sources-say-14101657.html",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "regulatory"
-      },
-      {
-        "headline": "Specialty paper maker Sillverton Industries sets price band at Rs 68-72 for Rs 425-crore IPO, public issue to open on December 16",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/ipo/specialty-paper-maker-sillverton-industries-sets-price-band-at-rs-68-72-for-rs-425-crore-ipo-public-issue-to-open-on-december-16-14101530.html",
+        "headline": "Trading ban may derail Rs 2,000-crore fundraise, SpiceJet tells SAT",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/trading-ban-may-derail-2000-cr-fundraise-spicejet-tells-regulator/articleshow/136672077.cms",
         "sentiment": "neutral",
         "stocks": [],
         "category": "regulatory"
       }
     ],
-    "insider": [],
+    "insider": [
+      {
+        "headline": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
+        "source": "Economic Times",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
+        "sentiment": "neutral",
+        "stocks": [],
+        "category": "insider"
+      }
+    ],
     "geopolitical": [
       {
         "headline": "\ud83d\udd4a\ufe0f Global Markets Rally on Easing Geopolitical Tensions",
@@ -1318,7 +1265,7 @@
   "ipos": {
     "source": "InvestorGain",
     "source_url": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-    "fetched_at": "2026-12-11T17:11:31.930070+05:30",
+    "fetched_at": "2026-12-12T17:26:53.212699+05:30",
     "disclaimer": "Grey market premium is unofficial, unregulated and indicative only. It does not guarantee listing gains or represent investment advice.",
     "open": [
       {
@@ -1326,21 +1273,21 @@
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "open",
-        "gmp": 45.0,
-        "gmp_pct": 35.43,
+        "gmp": 61.0,
+        "gmp_pct": 48.03,
         "issue_price": 127.0,
-        "estimated_listing_price": 172.0,
-        "market_read": "Strong positive GMP snapshot, but grey-market quotes are unofficial and can reverse. Overall subscription reported at 2.1x.",
+        "estimated_listing_price": 188.0,
+        "market_read": "Strong positive GMP snapshot, but grey-market quotes are unofficial and can reverse. Overall subscription reported at 2.42x.",
         "issue_size": "\u20b91329.57 Cr",
         "lot_size": 118,
         "open_date": "2026-12-11",
         "close_date": "2026-12-15",
         "allotment_date": "2026-12-16",
         "listing_date": "2026-12-18",
-        "subscription": "2.1x",
+        "subscription": "2.42x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "11-Dec 16:02",
+        "source_updated": "12-Dec 17:02",
         "source_url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/"
       },
       {
@@ -1348,21 +1295,21 @@
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "open",
-        "gmp": 85.0,
-        "gmp_pct": 20.14,
+        "gmp": 83.0,
+        "gmp_pct": 19.67,
         "issue_price": 422.0,
-        "estimated_listing_price": 507.0,
-        "market_read": "Strong positive GMP snapshot, but grey-market quotes are unofficial and can reverse. Overall subscription reported at 1.37x.",
+        "estimated_listing_price": 505.0,
+        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast. Overall subscription reported at 1.59x.",
         "issue_size": "\u20b9967.00 Cr",
         "lot_size": 35,
         "open_date": "2026-12-10",
         "close_date": "2026-12-14",
         "allotment_date": "2026-12-15",
         "listing_date": "2026-12-17",
-        "subscription": "1.37x",
+        "subscription": "1.59x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "11-Dec 16:02",
+        "source_updated": "12-Dec 17:02",
         "source_url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/"
       },
       {
@@ -1370,10 +1317,10 @@
         "exchange": "BSE SME",
         "category": "SME",
         "status": "open",
-        "gmp": 10.0,
-        "gmp_pct": 5.62,
+        "gmp": 20.0,
+        "gmp_pct": 11.24,
         "issue_price": 178.0,
-        "estimated_listing_price": 188.0,
+        "estimated_listing_price": 198.0,
         "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast. Overall subscription reported at 0.3x.",
         "issue_size": "\u20b972.08 Cr",
         "lot_size": 800,
@@ -1384,7 +1331,7 @@
         "subscription": "0.3x",
         "rating": "",
         "anchor_status": "\u274c",
-        "source_updated": "11-Dec 16:02",
+        "source_updated": "12-Dec 17:02",
         "source_url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/"
       },
       {
@@ -1392,21 +1339,21 @@
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "open",
-        "gmp": 0.35,
-        "gmp_pct": 2.69,
+        "gmp": 0.55,
+        "gmp_pct": 4.23,
         "issue_price": 13.0,
-        "estimated_listing_price": 13.35,
-        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast. Overall subscription reported at 0.43x.",
+        "estimated_listing_price": 13.55,
+        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast. Overall subscription reported at 0.44x.",
         "issue_size": "\u20b93350.00 Cr",
         "lot_size": 1153,
         "open_date": "2026-12-11",
         "close_date": "2026-12-15",
         "allotment_date": "2026-12-16",
         "listing_date": "2026-12-18",
-        "subscription": "0.43x",
+        "subscription": "0.44x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "11-Dec 15:58",
+        "source_updated": "12-Dec 16:59",
         "source_url": "https://www.investorgain.com/gmp/oyo-ipo/2095/"
       },
       {
@@ -1414,10 +1361,10 @@
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "open",
-        "gmp": 2.0,
-        "gmp_pct": 1.12,
+        "gmp": 5.0,
+        "gmp_pct": 2.79,
         "issue_price": 179.0,
-        "estimated_listing_price": 181.0,
+        "estimated_listing_price": 184.0,
         "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast. Overall subscription reported at 0.39x.",
         "issue_size": "\u20b91418.39 Cr",
         "lot_size": 83,
@@ -1428,32 +1375,54 @@
         "subscription": "0.39x",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "11-Dec 16:02",
+        "source_updated": "12-Dec 17:02",
         "source_url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/"
       }
     ],
     "upcoming": [
       {
-        "name": "Hotel Polo Towers",
+        "name": "Sillverton Industries",
         "exchange": "IPO",
         "category": "Mainboard",
         "status": "upcoming",
-        "gmp": null,
-        "gmp_pct": null,
-        "issue_price": null,
-        "estimated_listing_price": null,
-        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
-        "issue_size": "",
-        "lot_size": null,
-        "open_date": null,
-        "close_date": null,
-        "allotment_date": null,
-        "listing_date": null,
+        "gmp": 7.0,
+        "gmp_pct": 9.72,
+        "issue_price": 72.0,
+        "estimated_listing_price": 79.0,
+        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
+        "issue_size": "\u20b9425.00 Cr",
+        "lot_size": 208,
+        "open_date": "2026-12-16",
+        "close_date": "2026-12-18",
+        "allotment_date": "2026-12-21",
+        "listing_date": "2026-12-23",
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "11-Dec 14:30",
-        "source_url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/"
+        "source_updated": "12-Dec 17:02",
+        "source_url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/"
+      },
+      {
+        "name": "Svatantra Microfin",
+        "exchange": "IPO",
+        "category": "Mainboard",
+        "status": "upcoming",
+        "gmp": 5.0,
+        "gmp_pct": 4.55,
+        "issue_price": 110.0,
+        "estimated_listing_price": 115.0,
+        "market_read": "Positive but modest GMP snapshot; it is not a reliable listing forecast.",
+        "issue_size": "\u20b92116.21 Cr",
+        "lot_size": 136,
+        "open_date": "2026-12-16",
+        "close_date": "2026-12-18",
+        "allotment_date": "2026-12-21",
+        "listing_date": "2026-12-23",
+        "subscription": "-",
+        "rating": "",
+        "anchor_status": "\u2705",
+        "source_updated": "12-Dec 17:02",
+        "source_url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/"
       },
       {
         "name": "Anjali Labtech",
@@ -1474,7 +1443,7 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "11-Dec 11:20",
+        "source_updated": "12-Dec 5:55",
         "source_url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/"
       },
       {
@@ -1496,8 +1465,52 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u274c",
-        "source_updated": "11-Dec 11:30",
+        "source_updated": "12-Dec 5:55",
         "source_url": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/"
+      },
+      {
+        "name": "Ujin Pharma",
+        "exchange": "IPO",
+        "category": "Mainboard",
+        "status": "upcoming",
+        "gmp": null,
+        "gmp_pct": null,
+        "issue_price": null,
+        "estimated_listing_price": null,
+        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
+        "issue_size": "-",
+        "lot_size": null,
+        "open_date": "2026-12-17",
+        "close_date": "2026-12-21",
+        "allotment_date": "2026-12-22",
+        "listing_date": "2026-12-24",
+        "subscription": "-",
+        "rating": "",
+        "anchor_status": "\u2705",
+        "source_updated": "12-Dec 10:00",
+        "source_url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/"
+      },
+      {
+        "name": "Hotel Polo Towers",
+        "exchange": "IPO",
+        "category": "Mainboard",
+        "status": "upcoming",
+        "gmp": null,
+        "gmp_pct": null,
+        "issue_price": null,
+        "estimated_listing_price": null,
+        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
+        "issue_size": "",
+        "lot_size": null,
+        "open_date": "2026-12-17",
+        "close_date": "2026-12-21",
+        "allotment_date": "2026-12-22",
+        "listing_date": "2026-12-24",
+        "subscription": "-",
+        "rating": "",
+        "anchor_status": "\u2705",
+        "source_updated": "12-Dec 5:55",
+        "source_url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/"
       },
       {
         "name": "Appl Containers",
@@ -1518,52 +1531,8 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "11-Dec 15:56",
+        "source_updated": "12-Dec 16:59",
         "source_url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/"
-      },
-      {
-        "name": "Sillverton Industries",
-        "exchange": "IPO",
-        "category": "Mainboard",
-        "status": "upcoming",
-        "gmp": null,
-        "gmp_pct": null,
-        "issue_price": 72.0,
-        "estimated_listing_price": null,
-        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
-        "issue_size": "\u20b9425.00 Cr",
-        "lot_size": 208,
-        "open_date": "2026-12-16",
-        "close_date": "2026-12-18",
-        "allotment_date": "2026-12-21",
-        "listing_date": "2026-12-23",
-        "subscription": "-",
-        "rating": "",
-        "anchor_status": "\u2705",
-        "source_updated": "11-Dec 15:54",
-        "source_url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/"
-      },
-      {
-        "name": "Svatantra Microfin",
-        "exchange": "IPO",
-        "category": "Mainboard",
-        "status": "upcoming",
-        "gmp": null,
-        "gmp_pct": null,
-        "issue_price": 110.0,
-        "estimated_listing_price": null,
-        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
-        "issue_size": "\u20b92116.21 Cr",
-        "lot_size": 136,
-        "open_date": "2026-12-16",
-        "close_date": "2026-12-18",
-        "allotment_date": "2026-12-21",
-        "listing_date": "2026-12-23",
-        "subscription": "-",
-        "rating": "",
-        "anchor_status": "\u2705",
-        "source_updated": "11-Dec 15:56",
-        "source_url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/"
       },
       {
         "name": "Alps Digital Devices",
@@ -1584,7 +1553,7 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "11-Dec 16:01",
+        "source_updated": "12-Dec 16:56",
         "source_url": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/"
       },
       {
@@ -1606,30 +1575,8 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u2705",
-        "source_updated": "11-Dec 15:56",
+        "source_updated": "12-Dec 16:55",
         "source_url": "https://www.investorgain.com/gmp/paptech-corp-ipo/2404/"
-      },
-      {
-        "name": "Dasra Healthcare",
-        "exchange": "NSE SME",
-        "category": "SME",
-        "status": "upcoming",
-        "gmp": null,
-        "gmp_pct": null,
-        "issue_price": 194.0,
-        "estimated_listing_price": null,
-        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
-        "issue_size": "\u20b972.75 Cr",
-        "lot_size": 600,
-        "open_date": "2026-12-15",
-        "close_date": "2026-12-17",
-        "allotment_date": "2026-12-18",
-        "listing_date": "2026-12-22",
-        "subscription": "-",
-        "rating": "",
-        "anchor_status": "\u274c",
-        "source_updated": "11-Dec 15:56",
-        "source_url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/"
       },
       {
         "name": "Meta Tech Ventures",
@@ -1650,8 +1597,30 @@
         "subscription": "-",
         "rating": "",
         "anchor_status": "\u274c",
-        "source_updated": "11-Dec 15:56",
+        "source_updated": "12-Dec 16:55",
         "source_url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/"
+      },
+      {
+        "name": "Dasra Healthcare",
+        "exchange": "NSE SME",
+        "category": "SME",
+        "status": "upcoming",
+        "gmp": null,
+        "gmp_pct": null,
+        "issue_price": 194.0,
+        "estimated_listing_price": null,
+        "market_read": "No GMP quote reported; a GMP-based listing estimate is unavailable.",
+        "issue_size": "\u20b972.75 Cr",
+        "lot_size": 600,
+        "open_date": "2026-12-15",
+        "close_date": "2026-12-17",
+        "allotment_date": "2026-12-18",
+        "listing_date": "2026-12-22",
+        "subscription": "-",
+        "rating": "",
+        "anchor_status": "\u274c",
+        "source_updated": "12-Dec 17:00",
+        "source_url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/"
       }
     ]
   }
