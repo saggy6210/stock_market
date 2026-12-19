@@ -1,84 +1,84 @@
 {
-  "timestamp": "2026-12-18T01:38:50.989658",
+  "timestamp": "2026-12-19T01:30:30.422355",
   "indices": {
     "nifty50": {
-      "value": 25666.7,
+      "value": 25660.25,
       "change": 0.0,
       "change_pct": 0.0,
       "direction": "positive"
     },
     "sensex": {
-      "value": 83537.32,
+      "value": 83586.55,
       "change": 0.0,
       "change_pct": 0.0,
       "direction": "positive"
     },
     "niftybank": {
-      "value": 63250.95,
+      "value": 63579.75,
       "change": 0.0,
       "change_pct": 0.0,
       "direction": "positive"
     },
     "niftyit": {
-      "value": 32949.8,
+      "value": 32258.3,
       "change": 0.0,
       "change_pct": 0.0,
       "direction": "positive"
     },
     "vix": {
-      "value": 14.58,
+      "value": 14.16,
       "change": 0.0,
       "change_pct": 0.0,
       "direction": "positive"
     },
     "dow": {
-      "value": 48973.79,
-      "change": 1057.37,
-      "change_pct": 2.21,
+      "value": 49574.63,
+      "change": 600.84,
+      "change_pct": 1.23,
       "direction": "positive"
     },
     "nasdaq": {
-      "value": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14,
+      "value": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92,
       "direction": "positive"
     },
     "usdinr": {
-      "value": 92.28,
-      "change": 0.19,
-      "change_pct": 0.2,
-      "direction": "positive"
+      "value": 92.29,
+      "change": -0.0,
+      "change_pct": -0.0,
+      "direction": "negative"
     }
   },
   "commodities": {
     "gold": {
-      "value": 3725.9,
-      "change": 87.1,
-      "change_pct": 2.39,
-      "direction": "positive"
+      "value": 3675.1,
+      "change": -59.5,
+      "change_pct": -1.59,
+      "direction": "negative"
     },
     "silver": {
-      "value": 43.44,
-      "change": 2.06,
-      "change_pct": 4.98,
-      "direction": "positive"
+      "value": 43.1,
+      "change": -0.22,
+      "change_pct": -0.5,
+      "direction": "negative"
     },
     "copper": {
       "value": 5.47,
-      "change": 0.25,
-      "change_pct": 4.78,
+      "change": 0.05,
+      "change_pct": 1.02,
       "direction": "positive"
     },
     "crude": {
-      "value": 80.4,
-      "change": 2.06,
-      "change_pct": 2.63,
-      "direction": "positive"
+      "value": 81.05,
+      "change": -0.46,
+      "change_pct": -0.56,
+      "direction": "negative"
     },
     "naturalgas": {
-      "value": 3.63,
-      "change": -0.27,
-      "change_pct": -6.95,
+      "value": 3.57,
+      "change": -0.04,
+      "change_pct": -1.0,
       "direction": "negative"
     }
   },
@@ -161,7 +161,7 @@
         "sector": "Energy",
         "old_price": 466.69,
         "current_price": NaN,
-        "low_52w": 357.04,
+        "low_52w": 358.96,
         "fall_pct": NaN,
         "buy_signal": "Hold"
       },
@@ -179,7 +179,7 @@
         "sector": "Financial Services",
         "old_price": 376.84,
         "current_price": NaN,
-        "low_52w": 280.3,
+        "low_52w": 276.35,
         "fall_pct": NaN,
         "buy_signal": "Hold"
       },
@@ -298,7 +298,7 @@
         "sector": "Energy",
         "old_price": 466.69,
         "current_price": NaN,
-        "low_52w": 357.04,
+        "low_52w": 358.96,
         "fall_pct": NaN,
         "buy_signal": "Hold"
       },
@@ -316,7 +316,7 @@
         "sector": "Financial Services",
         "old_price": 376.84,
         "current_price": NaN,
-        "low_52w": 280.3,
+        "low_52w": 276.35,
         "fall_pct": NaN,
         "buy_signal": "Hold"
       },
@@ -453,7 +453,7 @@
         "sector": "Financial Services",
         "old_price": 376.84,
         "current_price": NaN,
-        "low_52w": 280.3,
+        "low_52w": 276.35,
         "fall_pct": NaN,
         "buy_signal": "Hold"
       },
@@ -816,30 +816,43 @@
     "buy": [],
     "avoid": [
       {
+        "symbol": "SBIN",
+        "sector": "Banking",
+        "current_price": NaN,
+        "high_52w": 1212.84,
+        "low_52w": 933.9,
+        "fall_pct": NaN,
+        "rsi": 25.5,
+        "risk_level": "Medium",
+        "downside_pct": 15,
+        "signal": "Avoid",
+        "reason": "PSU bank recovery play"
+      },
+      {
         "symbol": "RELIANCE",
         "sector": "Energy",
         "current_price": NaN,
         "high_52w": 1604.38,
         "low_52w": 1152.2,
         "fall_pct": NaN,
-        "rsi": 7.5,
+        "rsi": 9.2,
         "risk_level": "Medium",
         "downside_pct": 15,
         "signal": "Avoid",
         "reason": "Jio and retail growth"
       },
       {
-        "symbol": "ONGC",
-        "sector": "Oil & Gas",
+        "symbol": "BHARTIARTL",
+        "sector": "Telecom",
         "current_price": NaN,
-        "high_52w": 295.76,
-        "low_52w": 211.08,
+        "high_52w": 2172.9,
+        "low_52w": 1718.87,
         "fall_pct": NaN,
-        "rsi": 29.4,
+        "rsi": 25.4,
         "risk_level": "Medium",
         "downside_pct": 15,
         "signal": "Avoid",
-        "reason": "Crude price exposure"
+        "reason": "ARPU improvement, 5G"
       },
       {
         "symbol": "SUZLON",
@@ -848,7 +861,7 @@
         "high_52w": 60.45,
         "low_52w": 33.15,
         "fall_pct": NaN,
-        "rsi": 15.5,
+        "rsi": 13.2,
         "risk_level": "Medium",
         "downside_pct": 15,
         "signal": "Avoid",
@@ -861,7 +874,7 @@
         "high_52w": 990.03,
         "low_52w": 669.2,
         "fall_pct": NaN,
-        "rsi": 62.2,
+        "rsi": 52.2,
         "risk_level": "Low",
         "downside_pct": 8,
         "signal": "Hold",
@@ -874,24 +887,11 @@
         "high_52w": 1685.1,
         "low_52w": 1177.67,
         "fall_pct": NaN,
-        "rsi": 57.8,
+        "rsi": 43.3,
         "risk_level": "Low",
         "downside_pct": 8,
         "signal": "Hold",
         "reason": "Digital banking growth"
-      },
-      {
-        "symbol": "SBIN",
-        "sector": "Banking",
-        "current_price": NaN,
-        "high_52w": 1212.84,
-        "low_52w": 933.9,
-        "fall_pct": NaN,
-        "rsi": 37.4,
-        "risk_level": "Low",
-        "downside_pct": 8,
-        "signal": "Hold",
-        "reason": "PSU bank recovery play"
       },
       {
         "symbol": "KOTAKBANK",
@@ -900,7 +900,7 @@
         "high_52w": 537.05,
         "low_52w": 344.9,
         "fall_pct": NaN,
-        "rsi": 61.5,
+        "rsi": 55.7,
         "risk_level": "Low",
         "downside_pct": 8,
         "signal": "Hold",
@@ -913,7 +913,7 @@
         "high_52w": 1481.0,
         "low_52w": 1149.41,
         "fall_pct": NaN,
-        "rsi": 65.6,
+        "rsi": 60.1,
         "risk_level": "Low",
         "downside_pct": 8,
         "signal": "Hold",
@@ -924,17 +924,17 @@
   "fii_dii": {
     "last_sessions": [
       {
-        "date": "18 Dec 2026",
+        "date": "19 Dec 2026",
         "fii_net": 672.09,
         "dii_net": 410.05
       },
       {
-        "date": "17 Dec 2026",
+        "date": "18 Dec 2026",
         "fii_net": -1711.19,
         "dii_net": 955.9
       },
       {
-        "date": "16 Dec 2026",
+        "date": "17 Dec 2026",
         "fii_net": -2811.97,
         "dii_net": 4168.17
       }
@@ -949,64 +949,58 @@
     }
   },
   "market_outlook": {
-    "sentiment": "NEUTRAL",
-    "badge_class": "neutral",
-    "summary": "\u26fd Crude oil up 2.6% - negative for India's trade balance. \ud83c\udf0f US markets positive: Dow +2.2%, NASDAQ +4.1%",
+    "sentiment": "BULLISH",
+    "badge_class": "bullish",
+    "summary": "\ud83c\udf0f US markets positive: Dow +1.2%, NASDAQ +1.9%",
     "vix": {
-      "value": 14.58,
+      "value": 14.16,
       "change_pct": 0.0
     },
     "crude": {
-      "value": 80.4,
-      "change_pct": 2.63
+      "value": 81.05,
+      "change_pct": -0.56
     },
     "reasons": [
-      "\u26fd Crude oil up 2.6% - negative for India's trade balance",
-      "\ud83c\udf0f US markets positive: Dow +2.2%, NASDAQ +4.1%"
+      "\ud83c\udf0f US markets positive: Dow +1.2%, NASDAQ +1.9%"
     ],
     "factors": [
       {
         "icon": "\ud83d\udcc9",
-        "label": "VIX 14.58",
+        "label": "VIX 14.16",
         "sublabel": "+0.0%",
         "status": "positive"
       },
       {
         "icon": "\u26fd",
-        "label": "Crude $80.40",
-        "sublabel": "+2.6%",
-        "status": "negative"
+        "label": "Crude $81.05",
+        "sublabel": "-0.6%",
+        "status": "positive"
       },
       {
         "icon": "\ud83c\uddfa\ud83c\uddf8",
-        "label": "Dow +2.2%",
+        "label": "Dow +1.2%",
         "sublabel": "US Markets",
         "status": "positive"
       },
       {
         "icon": "\ud83d\udcca",
-        "label": "NASDAQ +4.1%",
+        "label": "NASDAQ +1.9%",
         "sublabel": "Tech Sentiment",
         "status": "positive"
       }
     ],
-    "score": 2
+    "score": 5
   },
   "predictions": [
     {
-      "symbol": "ONGC",
-      "direction": "UP",
-      "reason": "Crude up 2.6%, benefits upstream O&G"
-    },
-    {
       "symbol": "RELIANCE",
       "direction": "UP",
-      "reason": "Refining margins improve on higher crude"
+      "reason": "Lower crude costs benefit refining; Jio/retail growth"
     },
     {
       "symbol": "INFY",
       "direction": "UP",
-      "reason": "NASDAQ +4.1%, positive for IT sentiment"
+      "reason": "NASDAQ +1.9%, positive for IT sentiment"
     },
     {
       "symbol": "HDFCBANK",
@@ -1022,88 +1016,106 @@
   "news": {
     "top_stories": [
       {
-        "headline": "US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points",
+        "headline": "Oyo shares extend gains, surge up to 24% on debut day; what should investors do?",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/us-markets-surge-as-tech-stocks-rally-nasdaq-jumps-2-73-dow-gains-over-465-points-14106481.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/oyo-shares-extend-gains-surge-up-to-24-on-debut-day-what-should-investors-do-14106983.html",
         "sentiment": "positive",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "Tech stocks surge as AI optimism returns and Nvidia shares soar",
+        "headline": "Premier, Waaree Energies shares fall up to 11% as JM Financial flags decline in solar module prices",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/tech-stocks-surge-as-ai-optimism-returns-and-nvidia-shares-soar-2-14106568.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "general"
-      },
-      {
-        "headline": "Wall Street rallies as AI optimism lifts tech stocks, Nasdaq 100 surges 4.4% and S&P 500 jumps 3.2%",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/tech-stocks-surge-as-ai-optimism-returns-and-nvidia-shares-soar-14106554.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "general"
-      },
-      {
-        "headline": "Nifty Pharma index rises 1.4%; Zydus Life, Glenmark lead gains: What lies ahead?",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/nifty-pharma-index-rises-1-4-zydus-life-glenmark-lead-gains-what-lies-ahead-14106253.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "general"
-      },
-      {
-        "headline": "BSE raises index options charges, cuts cash market fees, new charges closer to NSE",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/bse-raises-index-options-charges-cuts-cash-market-fees-new-charges-closer-to-nse-14106545.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/premier-waaree-energies-shares-fall-up-to-11-as-jm-financial-flags-decline-in-solar-module-prices-14106985.html",
         "sentiment": "negative",
         "stocks": [],
         "category": "general"
-      }
-    ],
-    "earnings": [
-      {
-        "headline": "Nasdaq futures surge 2% amid recovery in US tech stocks; Accenture surges 7% post Q1 results",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/nasdaq-futures-surge-2-amid-recovery-in-us-tech-stocks-accenture-surges-7-post-q1-results-14106335.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "earnings"
       },
       {
-        "headline": "Daily Voice: Healthy Q3 earnings, but beating September quarter tough; gold a hedge, says Anuj Jain",
+        "headline": "US stocks extend gains as traders look past micron",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-healthy-q3-earnings-but-beating-september-quarter-tough-gold-a-hedge-says-anuj-jain-14106563.html",
-        "sentiment": "neutral",
+        "url": "https://www.moneycontrol.com/news/markets/global-markets/us-stocks-extend-gains-as-traders-look-past-micron-14107367.html",
+        "sentiment": "positive",
         "stocks": [],
-        "category": "earnings"
+        "category": "general"
+      },
+      {
+        "headline": "Nasdaq 100 futures retreat 0.5% after weak outlook from Micron Technology",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/nasdaq-100-futures-retreat-0-5-after-weak-outlook-from-micron-technology-14107141.html",
+        "sentiment": "negative",
+        "stocks": [],
+        "category": "general"
+      },
+      {
+        "headline": "Graphite India shares rise up to 9% as Emkay sees 43% upside",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/graphite-india-shares-rise-up-to-9-as-emkay-sees-43-upside-14106895.html",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "general"
       }
     ],
+    "earnings": [],
     "orders": [
       {
-        "headline": "From Rs 67-crore Shark Tank valuation to Rs 600-crore Kwality Wall\u2019s deal: How Kiran Shah scaled Go Zero\u2019s valuation 9x in 2 years",
+        "headline": "Sun Pharma, Cipla shares jump over 4% as pharma stocks rally; India-US trade deal eases tariff concerns",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/from-rs-67-crore-shark-tank-valuation-to-rs-600-crore-kwality-wall-s-deal-how-kiran-shah-scaled-go-zero-s-valuation-9x-in-2-years-14106348.html",
-        "sentiment": "neutral",
+        "url": "https://www.moneycontrol.com/news/business/markets/sun-pharma-cipla-shares-jump-over-4-as-pharma-stocks-rally-india-us-trade-deal-eases-tariff-concerns-14106997.html",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "orders"
+      },
+      {
+        "headline": "Record Rs 1.35 lakh crore block deals in 2026; domestic MFs absorb big exits",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/record-rs-1-35-lakh-crore-block-deals-in-2026-domestic-mfs-absorb-big-exits-14106955.html",
+        "sentiment": "positive",
         "stocks": [],
         "category": "orders"
       }
     ],
-    "regulatory": [],
+    "regulatory": [
+      {
+        "headline": "Maharashtra Oil Extractions gets SEBI nod for Rs 370-crore IPO",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/ipo/maharashtra-oil-extractions-gets-sebi-nod-for-rs-370-crore-ipo-14107194.html",
+        "sentiment": "neutral",
+        "stocks": [],
+        "category": "regulatory"
+      },
+      {
+        "headline": "Technical View: Consolidation likely to continue next week unless Nifty tops 26,000, Bank Nifty clears 65,000; VIX offers comfort",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/technical-view-consolidation-likely-to-continue-next-week-unless-nifty-tops-26-000-bank-nifty-clears-65-000-vix-offers-comfort-14107136.html",
+        "sentiment": "neutral",
+        "stocks": [],
+        "category": "regulatory"
+      }
+    ],
     "insider": [
       {
-        "headline": "Bulk Deals: Carnelian, Amansa Holdings buy 2.5% stake in Fibe parent; Porinju Veliyath's Equity Intelligence pares stake in Xpro India",
+        "headline": "Patanjali Foods to revisit Rs 965-crore buyback terms after share price decline",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/bulk-deals-carnelian-amansa-holdings-buy-2-5-stake-in-fibe-parent-porinju-veliyath-s-equity-intelligence-pares-stake-in-xpro-india-14106439.html",
-        "sentiment": "neutral",
+        "url": "https://www.moneycontrol.com/news/business/markets/patanjali-foods-to-revisit-rs-965-crore-buyback-terms-after-share-price-decline-14107383.html",
+        "sentiment": "negative",
         "stocks": [],
         "category": "insider"
       },
       {
-        "headline": "Sequoia Capital, Peak XV Partners offload 9.8% stake in Honasa Consumer; Motilal Oswal picks up 4.49%",
+        "headline": "Bulk deals: Fidelity Funds buys Atomberg stake; Kotak MF picks up Rs 187-crore stake in Parag Milk Foods",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/sequoia-capital-peak-xv-partners-offload-9-8-stake-in-honasa-consumer-motilal-oswal-picks-up-4-49-14106393.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/bulk-deals-fidelity-funds-buys-atomberg-stake-kotak-mf-picks-up-rs-187-crore-stake-in-parag-milk-foods-14107330.html",
+        "sentiment": "neutral",
+        "stocks": [
+          "KOTAK"
+        ],
+        "category": "insider"
+      },
+      {
+        "headline": "Father in Rs 40 lakh debt, plans another loan for wedding: 20-year-old son says 'I will forever pay for my family\u2019s mistakes'",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/father-in-rs-40-lakh-debt-plans-another-loan-for-wedding-20-year-old-son-says-i-will-forever-pay-for-my-family-s-mistakes-14107180.html",
         "sentiment": "neutral",
         "stocks": [],
         "category": "insider"
@@ -1145,7 +1157,7 @@
   "ipos": {
     "source": "InvestorGain",
     "source_url": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-    "fetched_at": "2026-12-18T07:09:38.757399+05:30",
+    "fetched_at": "2026-12-19T07:01:05.042197+05:30",
     "disclaimer": "Grey market premium is unofficial, unregulated and indicative only. It does not guarantee listing gains or represent investment advice.",
     "open": [],
     "upcoming": []
