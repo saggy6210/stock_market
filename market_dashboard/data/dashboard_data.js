@@ -1,6 +1,6 @@
-// Auto-generated on 2026-12-20T01:18:02.900132
+// Auto-generated on 2026-12-21T01:29:20.623720
 const DASHBOARD_DATA = {
-  "timestamp": "2026-12-20T01:17:44.270846",
+  "timestamp": "2026-12-21T01:29:02.362983",
   "indices": {
     "nifty50": {
       "value": 25728.55,
@@ -45,41 +45,41 @@ const DASHBOARD_DATA = {
       "direction": "positive"
     },
     "usdinr": {
-      "value": 92.31,
-      "change": 0.01,
-      "change_pct": 0.02,
-      "direction": "positive"
+      "value": 92.29,
+      "change": -0.0,
+      "change_pct": -0.0,
+      "direction": "negative"
     }
   },
   "commodities": {
     "gold": {
-      "value": 3677.9,
-      "change": -56.7,
-      "change_pct": -1.52,
-      "direction": "negative"
+      "value": 3691.1,
+      "change": 13.2,
+      "change_pct": 0.36,
+      "direction": "positive"
     },
     "silver": {
-      "value": 42.75,
-      "change": -0.58,
-      "change_pct": -1.33,
-      "direction": "negative"
+      "value": 43.72,
+      "change": 0.97,
+      "change_pct": 2.27,
+      "direction": "positive"
     },
     "copper": {
-      "value": 5.38,
-      "change": -0.03,
-      "change_pct": -0.53,
-      "direction": "negative"
+      "value": 5.52,
+      "change": 0.13,
+      "change_pct": 2.46,
+      "direction": "positive"
     },
     "crude": {
-      "value": 81.25,
-      "change": -0.26,
-      "change_pct": -0.32,
+      "value": 81.22,
+      "change": -0.03,
+      "change_pct": -0.04,
       "direction": "negative"
     },
     "naturalgas": {
-      "value": 3.57,
-      "change": -0.04,
-      "change_pct": -1.0,
+      "value": 3.52,
+      "change": -0.06,
+      "change_pct": -1.54,
       "direction": "negative"
     }
   },
@@ -1066,17 +1066,17 @@ const DASHBOARD_DATA = {
   "fii_dii": {
     "last_sessions": [
       {
-        "date": "20 Dec 2026",
+        "date": "21 Dec 2026",
         "fii_net": 672.09,
         "dii_net": 410.05
       },
       {
-        "date": "19 Dec 2026",
+        "date": "20 Dec 2026",
         "fii_net": -1711.19,
         "dii_net": 955.9
       },
       {
-        "date": "18 Dec 2026",
+        "date": "19 Dec 2026",
         "fii_net": -2811.97,
         "dii_net": 4168.17
       }
@@ -1099,8 +1099,8 @@ const DASHBOARD_DATA = {
       "change_pct": -5.44
     },
     "crude": {
-      "value": 81.25,
-      "change_pct": -0.32
+      "value": 81.22,
+      "change_pct": -0.04
     },
     "reasons": [
       "\ud83d\udcc9 VIX down 5.4% indicating declining volatility/fear",
@@ -1115,8 +1115,8 @@ const DASHBOARD_DATA = {
       },
       {
         "icon": "\u26fd",
-        "label": "Crude $81.25",
-        "sublabel": "-0.3%",
+        "label": "Crude $81.22",
+        "sublabel": "-0.0%",
         "status": "positive"
       },
       {
@@ -1198,7 +1198,7 @@ const DASHBOARD_DATA = {
   "ipos": {
     "source": "InvestorGain",
     "source_url": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-    "fetched_at": "2026-12-20T06:48:02.811717+05:30",
+    "fetched_at": "2026-12-21T06:59:20.522283+05:30",
     "disclaimer": "Grey market premium is unofficial, unregulated and indicative only. It does not guarantee listing gains or represent investment advice.",
     "open": [],
     "upcoming": []
