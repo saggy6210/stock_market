@@ -1,6 +1,6 @@
-// Auto-generated on 2026-12-25T02:43:01.581548
+// Auto-generated on 2026-12-26T02:31:42.384304
 const DASHBOARD_DATA = {
-  "timestamp": "2026-12-25T02:42:34.088238",
+  "timestamp": "2026-12-26T02:30:54.541500",
   "indices": {
     "nifty50": {
       "value": 25280.4,
@@ -45,10 +45,10 @@ const DASHBOARD_DATA = {
       "direction": "positive"
     },
     "usdinr": {
-      "value": 92.83,
-      "change": -0.02,
-      "change_pct": -0.02,
-      "direction": "negative"
+      "value": 92.85,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "direction": "positive"
     }
   },
   "commodities": {
@@ -59,15 +59,15 @@ const DASHBOARD_DATA = {
       "direction": "positive"
     },
     "silver": {
-      "value": 42.75,
-      "change": 1.29,
-      "change_pct": 3.12,
+      "value": 42.42,
+      "change": 0.96,
+      "change_pct": 2.32,
       "direction": "positive"
     },
     "copper": {
-      "value": 5.51,
-      "change": 0.1,
-      "change_pct": 1.89,
+      "value": 5.45,
+      "change": 0.04,
+      "change_pct": 0.81,
       "direction": "positive"
     },
     "crude": {
@@ -77,26 +77,17 @@ const DASHBOARD_DATA = {
       "direction": "negative"
     },
     "naturalgas": {
-      "value": 3.12,
-      "change": -0.42,
-      "change_pct": -11.8,
+      "value": 3.44,
+      "change": -0.1,
+      "change_pct": -2.79,
       "direction": "negative"
     }
   },
   "screener": {
     "feb26": [
       {
-        "symbol": "RAILTEL",
-        "sector": "Unknown",
-        "old_price": 386.25,
-        "current_price": NaN,
-        "low_52w": 219.89,
-        "fall_pct": NaN,
-        "buy_signal": "Hold"
-      },
-      {
         "symbol": "RVNL",
-        "sector": "Unknown",
+        "sector": "Industrials",
         "old_price": 398.2,
         "current_price": 183.5,
         "low_52w": 176.8,
@@ -105,7 +96,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "HINDCOPPER",
-        "sector": "Unknown",
+        "sector": "Basic Materials",
         "old_price": 755.97,
         "current_price": 377.5,
         "low_52w": 371.1,
@@ -114,7 +105,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "SUZLON",
-        "sector": "Unknown",
+        "sector": "Industrials",
         "old_price": 60.45,
         "current_price": 31.0,
         "low_52w": 30.53,
@@ -123,7 +114,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "IRFC",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 133.7,
         "current_price": 77.04,
         "low_52w": 72.95,
@@ -132,7 +123,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "COCHINSHIP",
-        "sector": "Unknown",
+        "sector": "Industrials",
         "old_price": 1836.04,
         "current_price": 1065.0,
         "low_52w": 1058.5,
@@ -141,7 +132,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "NBCC",
-        "sector": "Unknown",
+        "sector": "Industrials",
         "old_price": 124.44,
         "current_price": 72.26,
         "low_52w": 66.81,
@@ -150,7 +141,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "SBICARD",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 903.24,
         "current_price": 537.9,
         "low_52w": 519.05,
@@ -158,8 +149,17 @@ const DASHBOARD_DATA = {
         "buy_signal": "Avoid"
       },
       {
+        "symbol": "RAILTEL",
+        "sector": "Communication Services",
+        "old_price": 386.25,
+        "current_price": 234.96,
+        "low_52w": 219.89,
+        "fall_pct": -39.17,
+        "buy_signal": "Avoid"
+      },
+      {
         "symbol": "POLICYBZR",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 1939.0,
         "current_price": 1226.6,
         "low_52w": 916.0,
@@ -168,7 +168,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "HUDCO",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 230.31,
         "current_price": 146.54,
         "low_52w": 140.68,
@@ -177,7 +177,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "PFC",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 470.95,
         "current_price": 304.8,
         "low_52w": 299.0,
@@ -186,7 +186,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "INFY",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 1653.52,
         "current_price": 1083.5,
         "low_52w": 958.44,
@@ -195,7 +195,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ADANIGREEN",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 1631.5,
         "current_price": 1072.2,
         "low_52w": 765.0,
@@ -204,7 +204,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "NCC",
-        "sector": "Unknown",
+        "sector": "Industrials",
         "old_price": 169.16,
         "current_price": 112.81,
         "low_52w": 109.8,
@@ -213,7 +213,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "IDEA",
-        "sector": "Unknown",
+        "sector": "Communication Services",
         "old_price": 15.79,
         "current_price": 10.83,
         "low_52w": 8.13,
@@ -222,7 +222,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "TATAPOWER",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 462.04,
         "current_price": 316.9,
         "low_52w": 314.6,
@@ -231,7 +231,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "WIPRO",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 262.64,
         "current_price": 182.13,
         "low_52w": 156.79,
@@ -240,7 +240,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "SJVN",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 86.98,
         "current_price": 62.2,
         "low_52w": 46.08,
@@ -249,7 +249,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ONGC",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 295.76,
         "current_price": 216.54,
         "low_52w": 211.08,
@@ -258,7 +258,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "RECLTD",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 376.84,
         "current_price": 279.85,
         "low_52w": 274.35,
@@ -268,17 +268,8 @@ const DASHBOARD_DATA = {
     ],
     "jan26": [
       {
-        "symbol": "COCHINSHIP",
-        "sector": "Unknown",
-        "old_price": 1836.04,
-        "current_price": 1065.0,
-        "low_52w": 1058.5,
-        "fall_pct": -41.99,
-        "buy_signal": "Avoid"
-      },
-      {
         "symbol": "NBCC",
-        "sector": "Unknown",
+        "sector": "Industrials",
         "old_price": 124.44,
         "current_price": 72.26,
         "low_52w": 66.81,
@@ -287,7 +278,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "SBICARD",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 903.24,
         "current_price": 537.9,
         "low_52w": 519.05,
@@ -295,8 +286,17 @@ const DASHBOARD_DATA = {
         "buy_signal": "Avoid"
       },
       {
+        "symbol": "RAILTEL",
+        "sector": "Communication Services",
+        "old_price": 386.25,
+        "current_price": 234.96,
+        "low_52w": 219.89,
+        "fall_pct": -39.17,
+        "buy_signal": "Avoid"
+      },
+      {
         "symbol": "POLICYBZR",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 1939.0,
         "current_price": 1226.6,
         "low_52w": 916.0,
@@ -305,7 +305,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "HUDCO",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 230.31,
         "current_price": 146.54,
         "low_52w": 140.68,
@@ -314,7 +314,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "PFC",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 470.95,
         "current_price": 304.8,
         "low_52w": 299.0,
@@ -323,7 +323,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "INFY",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 1653.52,
         "current_price": 1083.5,
         "low_52w": 958.44,
@@ -332,7 +332,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ADANIGREEN",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 1631.5,
         "current_price": 1072.2,
         "low_52w": 765.0,
@@ -341,7 +341,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "NCC",
-        "sector": "Unknown",
+        "sector": "Industrials",
         "old_price": 169.16,
         "current_price": 112.81,
         "low_52w": 109.8,
@@ -350,7 +350,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "IDEA",
-        "sector": "Unknown",
+        "sector": "Communication Services",
         "old_price": 15.79,
         "current_price": 10.83,
         "low_52w": 8.13,
@@ -359,7 +359,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "TATAPOWER",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 462.04,
         "current_price": 316.9,
         "low_52w": 314.6,
@@ -368,7 +368,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "WIPRO",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 262.64,
         "current_price": 182.13,
         "low_52w": 156.79,
@@ -377,7 +377,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "SJVN",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 86.98,
         "current_price": 62.2,
         "low_52w": 46.08,
@@ -386,7 +386,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ONGC",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 295.76,
         "current_price": 216.54,
         "low_52w": 211.08,
@@ -395,7 +395,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "RECLTD",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 376.84,
         "current_price": 279.85,
         "low_52w": 274.35,
@@ -404,7 +404,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "BPCL",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 391.65,
         "current_price": 291.8,
         "low_52w": 266.6,
@@ -413,7 +413,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ADANIPOWER",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 254.2,
         "current_price": 191.0,
         "low_52w": 128.1,
@@ -422,7 +422,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "TCS",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 3269.78,
         "current_price": 2474.9,
         "low_52w": 1955.62,
@@ -431,7 +431,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "RELIANCE",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 1604.38,
         "current_price": 1228.8,
         "low_52w": 1152.2,
@@ -440,7 +440,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "MARUTI",
-        "sector": "Unknown",
+        "sector": "Consumer Cyclical",
         "old_price": 17197.29,
         "current_price": 13231.0,
         "low_52w": 10985.0,
@@ -451,7 +451,7 @@ const DASHBOARD_DATA = {
     "may25": [
       {
         "symbol": "PFC",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 470.95,
         "current_price": 304.8,
         "low_52w": 299.0,
@@ -460,7 +460,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "INFY",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 1653.52,
         "current_price": 1083.5,
         "low_52w": 958.44,
@@ -469,7 +469,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ADANIGREEN",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 1631.5,
         "current_price": 1072.2,
         "low_52w": 765.0,
@@ -478,7 +478,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "NCC",
-        "sector": "Unknown",
+        "sector": "Industrials",
         "old_price": 169.16,
         "current_price": 112.81,
         "low_52w": 109.8,
@@ -487,7 +487,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "IDEA",
-        "sector": "Unknown",
+        "sector": "Communication Services",
         "old_price": 15.79,
         "current_price": 10.83,
         "low_52w": 8.13,
@@ -496,7 +496,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "TATAPOWER",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 462.04,
         "current_price": 316.9,
         "low_52w": 314.6,
@@ -505,7 +505,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "WIPRO",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 262.64,
         "current_price": 182.13,
         "low_52w": 156.79,
@@ -514,7 +514,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "SJVN",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 86.98,
         "current_price": 62.2,
         "low_52w": 46.08,
@@ -523,7 +523,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ONGC",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 295.76,
         "current_price": 216.54,
         "low_52w": 211.08,
@@ -532,7 +532,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "RECLTD",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 376.84,
         "current_price": 279.85,
         "low_52w": 274.35,
@@ -541,7 +541,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "BPCL",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 391.65,
         "current_price": 291.8,
         "low_52w": 266.6,
@@ -550,7 +550,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ADANIPOWER",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 254.2,
         "current_price": 191.0,
         "low_52w": 128.1,
@@ -559,7 +559,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "TCS",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 3269.78,
         "current_price": 2474.9,
         "low_52w": 1955.62,
@@ -568,7 +568,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "RELIANCE",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 1604.38,
         "current_price": 1228.8,
         "low_52w": 1152.2,
@@ -577,7 +577,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "MARUTI",
-        "sector": "Unknown",
+        "sector": "Consumer Cyclical",
         "old_price": 17197.29,
         "current_price": 13231.0,
         "low_52w": 10985.0,
@@ -586,7 +586,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "NTPC",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 406.09,
         "current_price": 316.2,
         "low_52w": 289.28,
@@ -595,7 +595,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "IREDA",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 147.71,
         "current_price": 115.05,
         "low_52w": 98.78,
@@ -604,7 +604,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "MPHASIS",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 2897.32,
         "current_price": 2267.0,
         "low_52w": 1960.44,
@@ -613,7 +613,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "IOC",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 184.96,
         "current_price": 146.69,
         "low_52w": 124.92,
@@ -622,7 +622,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "HCLTECH",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 1713.75,
         "current_price": 1394.0,
         "low_52w": 1010.59,
@@ -633,7 +633,7 @@ const DASHBOARD_DATA = {
     "jan25": [
       {
         "symbol": "TATAPOWER",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 462.04,
         "current_price": 316.9,
         "low_52w": 314.6,
@@ -642,7 +642,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "WIPRO",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 262.64,
         "current_price": 182.13,
         "low_52w": 156.79,
@@ -651,7 +651,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "SJVN",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 86.98,
         "current_price": 62.2,
         "low_52w": 46.08,
@@ -660,7 +660,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ONGC",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 295.76,
         "current_price": 216.54,
         "low_52w": 211.08,
@@ -669,7 +669,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "RECLTD",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 376.84,
         "current_price": 279.85,
         "low_52w": 274.35,
@@ -678,7 +678,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "BPCL",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 391.65,
         "current_price": 291.8,
         "low_52w": 266.6,
@@ -687,7 +687,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "ADANIPOWER",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 254.2,
         "current_price": 191.0,
         "low_52w": 128.1,
@@ -696,7 +696,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "TCS",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 3269.78,
         "current_price": 2474.9,
         "low_52w": 1955.62,
@@ -705,7 +705,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "RELIANCE",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 1604.38,
         "current_price": 1228.8,
         "low_52w": 1152.2,
@@ -714,7 +714,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "MARUTI",
-        "sector": "Unknown",
+        "sector": "Consumer Cyclical",
         "old_price": 17197.29,
         "current_price": 13231.0,
         "low_52w": 10985.0,
@@ -723,7 +723,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "NTPC",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 406.09,
         "current_price": 316.2,
         "low_52w": 289.28,
@@ -732,7 +732,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "IREDA",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 147.71,
         "current_price": 115.05,
         "low_52w": 98.78,
@@ -741,7 +741,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "MPHASIS",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 2897.32,
         "current_price": 2267.0,
         "low_52w": 1960.44,
@@ -750,7 +750,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "IOC",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 184.96,
         "current_price": 146.69,
         "low_52w": 124.92,
@@ -759,7 +759,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "HCLTECH",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 1713.75,
         "current_price": 1394.0,
         "low_52w": 1010.59,
@@ -768,7 +768,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "COALINDIA",
-        "sector": "Unknown",
+        "sector": "Energy",
         "old_price": 466.69,
         "current_price": 383.0,
         "low_52w": 370.82,
@@ -777,7 +777,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "PAYTM",
-        "sector": "Unknown",
+        "sector": "Technology",
         "old_price": 1960.0,
         "current_price": 1611.0,
         "low_52w": 930.6,
@@ -786,7 +786,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "POWERGRID",
-        "sector": "Unknown",
+        "sector": "Utilities",
         "old_price": 319.73,
         "current_price": 267.8,
         "low_52w": 239.52,
@@ -795,7 +795,7 @@ const DASHBOARD_DATA = {
       },
       {
         "symbol": "HDFCBANK",
-        "sector": "Unknown",
+        "sector": "Financial Services",
         "old_price": 990.03,
         "current_price": 859.8,
         "low_52w": 669.2,
@@ -803,12 +803,12 @@ const DASHBOARD_DATA = {
         "buy_signal": "Hold"
       },
       {
-        "symbol": "NHPC",
-        "sector": "Unknown",
-        "old_price": 86.59,
-        "current_price": 76.48,
-        "low_52w": 68.79,
-        "fall_pct": -11.68,
+        "symbol": "DELHIVERY",
+        "sector": "Industrials",
+        "old_price": 524.0,
+        "current_price": 459.15,
+        "low_52w": 364.65,
+        "fall_pct": -12.38,
         "buy_signal": "Hold"
       }
     ]
@@ -1066,17 +1066,17 @@ const DASHBOARD_DATA = {
   "fii_dii": {
     "last_sessions": [
       {
-        "date": "25 Dec 2026",
+        "date": "26 Dec 2026",
         "fii_net": 672.09,
         "dii_net": 410.05
       },
       {
-        "date": "24 Dec 2026",
+        "date": "25 Dec 2026",
         "fii_net": -1711.19,
         "dii_net": 955.9
       },
       {
-        "date": "23 Dec 2026",
+        "date": "24 Dec 2026",
         "fii_net": -2811.97,
         "dii_net": 4168.17
       }
@@ -1159,6 +1159,22 @@ const DASHBOARD_DATA = {
   "news": {
     "top_stories": [
       {
+        "headline": "Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's driving the surge?",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/anthropic-overtakes-spacex-at-2-1-trillion-valuation-shares-rally-119-from-november-lows-what-s-driving-the-surge-14111271.html",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "general"
+      },
+      {
+        "headline": "China stocks erase rally sparked by authorities' rare midday vow",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow-14111326.html",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "general"
+      },
+      {
         "headline": "Bitcoin approaches $50,000 as 'quantum problem' concern eases",
         "source": "MoneyControl",
         "url": "https://www.moneycontrol.com/news/business/markets/bitcoin-approaches-50-000-as-quantum-problem-concern-eases-14111196.html",
@@ -1181,22 +1197,6 @@ const DASHBOARD_DATA = {
         "sentiment": "positive",
         "stocks": [],
         "category": "general"
-      },
-      {
-        "headline": "US stocks rise in their final, abbreviated day of trading for week",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/markets/global-markets/us-stocks-rise-in-their-final-abbreviated-day-of-trading-for-week-14111130.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "general"
-      },
-      {
-        "headline": "CoreWeave CDS spread widens 19 bps, snapping five-day decline; Oracle, Nvidia debt protection costs ease",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-widens-19-bps-snapping-five-day-decline-oracle-nvidia-debt-protection-costs-ease-14110881.html",
-        "sentiment": "negative",
-        "stocks": [],
-        "category": "general"
       }
     ],
     "earnings": [
@@ -1204,22 +1204,6 @@ const DASHBOARD_DATA = {
         "headline": "Daily Voice: Carnelian's Deepak Malik bets on 15% earnings growth in 2027, picks 3 investment themes",
         "source": "MoneyControl",
         "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-carnelian-s-deepak-malik-bets-on-15-earnings-growth-in-2027-picks-3-investment-themes-14111177.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "earnings"
-      },
-      {
-        "headline": "'Dad addicted to F&O trading, stopped talking to us': Son seeks help as father continues trading despite Rs 3 lakh losses",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/dad-addicted-to-f-o-trading-stopped-talking-to-us-son-seeks-help-as-father-continues-trading-despite-rs-3-lakh-losses-14110823.html",
-        "sentiment": "negative",
-        "stocks": [],
-        "category": "earnings"
-      },
-      {
-        "headline": "Swara Baby shares extend gains, hit upper circuit after Q2 results",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/swara-baby-shares-extend-gains-hit-upper-circuit-after-q2-results-14110768.html",
         "sentiment": "positive",
         "stocks": [],
         "category": "earnings"
@@ -1255,14 +1239,6 @@ const DASHBOARD_DATA = {
         "headline": "Transline Tech IPO: Rs 429 crore issue to open on Monday - Check price band, issue size, other key details",
         "source": "MoneyControl",
         "url": "https://www.moneycontrol.com/news/business/ipo/transline-tech-ipo-rs-429-crore-issue-to-open-on-monday-check-price-band-issue-size-other-key-details-14110834.html",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "regulatory"
-      },
-      {
-        "headline": "SME issue: Conceptia Tech IPO to open on Monday - Check price band, issue size, other key details",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/ipo/sme-issue-conceptia-tech-ipo-to-open-on-monday-check-price-band-issue-size-other-key-details-14110806.html",
         "sentiment": "neutral",
         "stocks": [],
         "category": "regulatory"
@@ -1316,7 +1292,7 @@ const DASHBOARD_DATA = {
   "ipos": {
     "source": "InvestorGain",
     "source_url": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-    "fetched_at": "2026-12-25T08:13:01.456733+05:30",
+    "fetched_at": "2026-12-26T08:01:42.257856+05:30",
     "disclaimer": "Grey market premium is unofficial, unregulated and indicative only. It does not guarantee listing gains or represent investment advice.",
     "open": [],
     "upcoming": []
