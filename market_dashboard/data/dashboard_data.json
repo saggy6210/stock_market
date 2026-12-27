@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T02:30:54.541500",
+  "timestamp": "2026-12-27T01:46:41.018336",
   "indices": {
     "nifty50": {
       "value": 25280.4,
@@ -44,9 +44,9 @@
       "direction": "positive"
     },
     "usdinr": {
-      "value": 92.85,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "value": 92.93,
+      "change": 0.08,
+      "change_pct": 0.09,
       "direction": "positive"
     }
   },
@@ -1065,17 +1065,17 @@
   "fii_dii": {
     "last_sessions": [
       {
-        "date": "26 Dec 2026",
+        "date": "27 Dec 2026",
         "fii_net": 672.09,
         "dii_net": 410.05
       },
       {
-        "date": "25 Dec 2026",
+        "date": "26 Dec 2026",
         "fii_net": -1711.19,
         "dii_net": 955.9
       },
       {
-        "date": "24 Dec 2026",
+        "date": "25 Dec 2026",
         "fii_net": -2811.97,
         "dii_net": 4168.17
       }
@@ -1200,6 +1200,22 @@
     ],
     "earnings": [
       {
+        "headline": "Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/photos/business/markets/sensex-nifty-log-steepest-weekly-losses-in-two-months-amid-fii-selling-rising-us-bond-yields-14111545.html",
+        "sentiment": "negative",
+        "stocks": [],
+        "category": "earnings"
+      },
+      {
+        "headline": "Daily Voice: Earnings quality to drive markets in 2027; IPO activity set to remain strong, says Nexedge CIO",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-earnings-quality-to-trump-market-momentum-in-2027-ipo-activity-set-to-remain-strong-says-nexedge-cio-14111494.html",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "earnings"
+      },
+      {
         "headline": "Daily Voice: Carnelian's Deepak Malik bets on 15% earnings growth in 2027, picks 3 investment themes",
         "source": "MoneyControl",
         "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-carnelian-s-deepak-malik-bets-on-15-earnings-growth-in-2027-picks-3-investment-themes-14111177.html",
@@ -1211,33 +1227,17 @@
     "orders": [],
     "regulatory": [
       {
+        "headline": "Tradomate gets Sebi stockbroker licence to expand AI-based trading platform",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/tradomate-gets-sebi-stockbroker-licence-to-expand-ai-based-trading-platform-14111742.html",
+        "sentiment": "neutral",
+        "stocks": [],
+        "category": "regulatory"
+      },
+      {
         "headline": "Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO",
         "source": "MoneyControl",
         "url": "https://www.moneycontrol.com/news/business/ipo/oswal-cables-raises-rs-130-5-crore-from-carnelian-bandhan-mf-aditya-birla-sun-life-amc-ahead-of-ipo-14111136.html",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "regulatory"
-      },
-      {
-        "headline": "SEBI clears IPO papers of Sunil Singhania's Abakkus Asset Manager, Ekkaa Electronics",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/ipo/sebi-clears-ipo-papers-of-sunil-singhania-s-abakkus-asset-manager-ekkaa-electronics-14111037.html",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "regulatory"
-      },
-      {
-        "headline": "Technical View: Break below weekly low may put Nifty's 25,000 at risk next week despite VIX hitting 3-month low; 63,900 key for Bank Nifty upside",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/technical-view-break-below-weekly-low-may-put-nifty-s-25-000-at-risk-next-week-despite-vix-hitting-3-month-low-63-900-key-for-bank-nifty-upside-14111023.html",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "regulatory"
-      },
-      {
-        "headline": "Transline Tech IPO: Rs 429 crore issue to open on Monday - Check price band, issue size, other key details",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/ipo/transline-tech-ipo-rs-429-crore-issue-to-open-on-monday-check-price-band-issue-size-other-key-details-14110834.html",
         "sentiment": "neutral",
         "stocks": [],
         "category": "regulatory"
@@ -1291,7 +1291,7 @@
   "ipos": {
     "source": "InvestorGain",
     "source_url": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-    "fetched_at": "2026-12-26T08:01:42.257856+05:30",
+    "fetched_at": "2026-12-27T07:17:06.196186+05:30",
     "disclaimer": "Grey market premium is unofficial, unregulated and indicative only. It does not guarantee listing gains or represent investment advice.",
     "open": [],
     "upcoming": []
