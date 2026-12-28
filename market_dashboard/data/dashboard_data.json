@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T01:46:41.018336",
+  "timestamp": "2026-12-28T02:17:05.152738",
   "indices": {
     "nifty50": {
       "value": 25280.4,
@@ -45,40 +45,40 @@
     },
     "usdinr": {
       "value": 92.93,
-      "change": 0.08,
-      "change_pct": 0.09,
+      "change": 0.0,
+      "change_pct": 0.0,
       "direction": "positive"
     }
   },
   "commodities": {
     "gold": {
-      "value": 3646.7,
-      "change": 28.1,
-      "change_pct": 0.78,
-      "direction": "positive"
+      "value": 3625.9,
+      "change": -20.8,
+      "change_pct": -0.57,
+      "direction": "negative"
     },
     "silver": {
-      "value": 42.42,
-      "change": 0.96,
-      "change_pct": 2.32,
-      "direction": "positive"
+      "value": 42.26,
+      "change": -0.17,
+      "change_pct": -0.4,
+      "direction": "negative"
     },
     "copper": {
-      "value": 5.45,
-      "change": 0.04,
-      "change_pct": 0.81,
+      "value": 5.47,
+      "change": 0.02,
+      "change_pct": 0.3,
       "direction": "positive"
     },
     "crude": {
-      "value": 80.93,
-      "change": -0.36,
-      "change_pct": -0.44,
+      "value": 80.53,
+      "change": -0.4,
+      "change_pct": -0.49,
       "direction": "negative"
     },
     "naturalgas": {
-      "value": 3.44,
-      "change": -0.1,
-      "change_pct": -2.79,
+      "value": 2.97,
+      "change": -0.48,
+      "change_pct": -13.82,
       "direction": "negative"
     }
   },
@@ -1065,17 +1065,17 @@
   "fii_dii": {
     "last_sessions": [
       {
-        "date": "27 Dec 2026",
+        "date": "28 Dec 2026",
         "fii_net": 672.09,
         "dii_net": 410.05
       },
       {
-        "date": "26 Dec 2026",
+        "date": "27 Dec 2026",
         "fii_net": -1711.19,
         "dii_net": 955.9
       },
       {
-        "date": "25 Dec 2026",
+        "date": "26 Dec 2026",
         "fii_net": -2811.97,
         "dii_net": 4168.17
       }
@@ -1098,8 +1098,8 @@
       "change_pct": -3.14
     },
     "crude": {
-      "value": 80.93,
-      "change_pct": -0.44
+      "value": 80.53,
+      "change_pct": -0.49
     },
     "reasons": [
       "\ud83d\udcc9 VIX down 3.1% indicating declining volatility/fear",
@@ -1114,8 +1114,8 @@
       },
       {
         "icon": "\u26fd",
-        "label": "Crude $80.93",
-        "sublabel": "-0.4%",
+        "label": "Crude $80.53",
+        "sublabel": "-0.5%",
         "status": "positive"
       },
       {
@@ -1158,10 +1158,10 @@
   "news": {
     "top_stories": [
       {
-        "headline": "Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's driving the surge?",
+        "headline": "Asian stocks, Nasdaq futures slip on chip concerns",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/anthropic-overtakes-spacex-at-2-1-trillion-valuation-shares-rally-119-from-november-lows-what-s-driving-the-surge-14111271.html",
-        "sentiment": "positive",
+        "url": "https://www.moneycontrol.com/news/markets/global-markets/asian-stocks-nasdaq-futures-slip-on-chip-concerns-14112082.html",
+        "sentiment": "negative",
         "stocks": [],
         "category": "general"
       },
@@ -1174,31 +1174,39 @@
         "category": "general"
       },
       {
-        "headline": "Bitcoin approaches $50,000 as 'quantum problem' concern eases",
+        "headline": "India\u2019s decade-long stock winning run at risk as AI hedge fades",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/bitcoin-approaches-50-000-as-quantum-problem-concern-eases-14111196.html",
-        "sentiment": "negative",
+        "url": "https://www.moneycontrol.com/news/business/markets/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades-14112081.html",
+        "sentiment": "neutral",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "EM stocks, currencies gain as US-China trade truce extended",
+        "headline": "Stock Market Live: Sensex, Nifty, GIFT Nifty updates today",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/em-stocks-currencies-gain-as-us-china-trade-truce-extended-14111194.html",
-        "sentiment": "positive",
+        "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-28-12-2026-liveblog-alpha-liveblog-14112078.html",
+        "sentiment": "neutral",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "S&P 500 notches back-to-back weekly gains as China truce extends",
+        "headline": "Daily Voice: Abakkus' Sanjay Doshi sees wealth creation potential in manufacturing and exports over medium to long term",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/s-p-500-notches-back-to-back-weekly-gains-as-china-truce-extends-14111189.html",
-        "sentiment": "positive",
+        "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-abakkus-sanjay-doshi-sees-wealth-creation-potential-in-manufacturing-and-exports-over-medium-to-long-term-14112041.html",
+        "sentiment": "neutral",
         "stocks": [],
         "category": "general"
       }
     ],
     "earnings": [
+      {
+        "headline": "Nifty may see more profit booking, Rahul Ghose picks two stocks for 2026\u2019s final trading week",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/nifty-may-see-more-profit-booking-rahul-ghose-picks-two-stocks-for-2026-s-final-trading-week-14111764.html",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "earnings"
+      },
       {
         "headline": "Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields",
         "source": "MoneyControl",
@@ -1214,18 +1222,18 @@
         "sentiment": "positive",
         "stocks": [],
         "category": "earnings"
-      },
-      {
-        "headline": "Daily Voice: Carnelian's Deepak Malik bets on 15% earnings growth in 2027, picks 3 investment themes",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-carnelian-s-deepak-malik-bets-on-15-earnings-growth-in-2027-picks-3-investment-themes-14111177.html",
-        "sentiment": "positive",
-        "stocks": [],
-        "category": "earnings"
       }
     ],
     "orders": [],
     "regulatory": [
+      {
+        "headline": "Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-this-ceo-sees-rare-opportunity-in-banking-stocks-names-top-bets-for-2027-14111864.html",
+        "sentiment": "neutral",
+        "stocks": [],
+        "category": "regulatory"
+      },
       {
         "headline": "Tradomate gets Sebi stockbroker licence to expand AI-based trading platform",
         "source": "MoneyControl",
@@ -1233,28 +1241,9 @@
         "sentiment": "neutral",
         "stocks": [],
         "category": "regulatory"
-      },
-      {
-        "headline": "Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/ipo/oswal-cables-raises-rs-130-5-crore-from-carnelian-bandhan-mf-aditya-birla-sun-life-amc-ahead-of-ipo-14111136.html",
-        "sentiment": "neutral",
-        "stocks": [],
-        "category": "regulatory"
       }
     ],
-    "insider": [
-      {
-        "headline": "HDFC MF buys 3.8% stake in Symbiotec Pharmalab; Mahogany Singapore sells TVS Supply shares worth Rs 186 crore",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/hdfc-mf-buys-3-8-stake-in-symbiotec-pharmalab-mahogany-singapore-sells-tvs-supply-shares-worth-rs-186-crore-14111155.html",
-        "sentiment": "neutral",
-        "stocks": [
-          "HDFC"
-        ],
-        "category": "insider"
-      }
-    ],
+    "insider": [],
     "geopolitical": [
       {
         "headline": "\ud83d\udd4a\ufe0f Global Markets Rally on Easing Geopolitical Tensions",
@@ -1291,7 +1280,7 @@
   "ipos": {
     "source": "InvestorGain",
     "source_url": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-    "fetched_at": "2026-12-27T07:17:06.196186+05:30",
+    "fetched_at": "2026-12-28T07:47:31.274494+05:30",
     "disclaimer": "Grey market premium is unofficial, unregulated and indicative only. It does not guarantee listing gains or represent investment advice.",
     "open": [],
     "upcoming": []
