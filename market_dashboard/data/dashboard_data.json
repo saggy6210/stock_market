@@ -1,85 +1,85 @@
 {
-  "timestamp": "2026-12-29T04:19:35.189547",
+  "timestamp": "2026-12-30T02:54:14.133659",
   "indices": {
     "nifty50": {
-      "value": 25416.2,
-      "change": 25.55,
-      "change_pct": 0.1,
-      "direction": "positive"
+      "value": 25274.85,
+      "change": -115.8,
+      "change_pct": -0.46,
+      "direction": "negative"
     },
     "sensex": {
-      "value": 82535.43,
-      "change": 16.35,
-      "change_pct": 0.02,
-      "direction": "positive"
+      "value": 82181.98,
+      "change": -337.1,
+      "change_pct": -0.41,
+      "direction": "negative"
     },
     "niftybank": {
-      "value": 63477.55,
-      "change": 85.8,
-      "change_pct": 0.14,
-      "direction": "positive"
+      "value": 62849.75,
+      "change": -542.0,
+      "change_pct": -0.86,
+      "direction": "negative"
     },
     "niftyit": {
-      "value": 31796.9,
-      "change": -74.65,
-      "change_pct": -0.23,
+      "value": 31752.1,
+      "change": -119.45,
+      "change_pct": -0.37,
       "direction": "negative"
     },
     "vix": {
-      "value": 12.9,
-      "change": -0.05,
-      "change_pct": -0.42,
-      "direction": "negative"
+      "value": 13.1,
+      "change": 0.15,
+      "change_pct": 1.16,
+      "direction": "positive"
     },
     "dow": {
-      "value": 50481.92,
-      "change": -57.23,
-      "change_pct": -0.11,
+      "value": 50455.94,
+      "change": -25.98,
+      "change_pct": -0.05,
       "direction": "negative"
     },
     "nasdaq": {
-      "value": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38,
+      "value": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61,
       "direction": "negative"
     },
     "usdinr": {
-      "value": 93.64,
-      "change": 0.8,
-      "change_pct": 0.87,
+      "value": 93.57,
+      "change": 0.07,
+      "change_pct": 0.07,
       "direction": "positive"
     }
   },
   "commodities": {
     "gold": {
-      "value": 3627.9,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "direction": "positive"
+      "value": 3559.0,
+      "change": -44.1,
+      "change_pct": -1.22,
+      "direction": "negative"
     },
     "silver": {
-      "value": 42.72,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "direction": "positive"
+      "value": 41.34,
+      "change": -0.21,
+      "change_pct": -0.51,
+      "direction": "negative"
     },
     "copper": {
-      "value": 5.49,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "value": 5.45,
+      "change": 0.06,
+      "change_pct": 1.08,
       "direction": "positive"
     },
     "crude": {
-      "value": 80.92,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "direction": "positive"
+      "value": 78.28,
+      "change": -1.61,
+      "change_pct": -2.02,
+      "direction": "negative"
     },
     "naturalgas": {
-      "value": 2.72,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "direction": "positive"
+      "value": 2.8,
+      "change": -0.19,
+      "change_pct": -6.39,
+      "direction": "negative"
     }
   },
   "screener": {
@@ -88,181 +88,181 @@
         "symbol": "RVNL",
         "sector": "Industrials",
         "old_price": 398.2,
-        "current_price": 181.75,
+        "current_price": 179.8,
         "low_52w": 176.8,
-        "fall_pct": -54.36,
+        "fall_pct": -54.85,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "HINDCOPPER",
         "sector": "Basic Materials",
         "old_price": 755.97,
-        "current_price": 372.4,
-        "low_52w": 370.8,
-        "fall_pct": -50.74,
+        "current_price": 371.15,
+        "low_52w": 370.5,
+        "fall_pct": -50.9,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "SUZLON",
         "sector": "Industrials",
         "old_price": 60.45,
-        "current_price": 31.74,
+        "current_price": 32.0,
         "low_52w": 30.53,
-        "fall_pct": -47.49,
+        "fall_pct": -47.06,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "IRFC",
         "sector": "Financial Services",
         "old_price": 133.7,
-        "current_price": 76.48,
+        "current_price": 75.42,
         "low_52w": 72.95,
-        "fall_pct": -42.8,
+        "fall_pct": -43.59,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "NBCC",
         "sector": "Industrials",
         "old_price": 124.44,
-        "current_price": 71.25,
+        "current_price": 70.7,
         "low_52w": 66.81,
-        "fall_pct": -42.74,
+        "fall_pct": -43.19,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "COCHINSHIP",
         "sector": "Industrials",
         "old_price": 1836.04,
-        "current_price": 1059.0,
-        "low_52w": 1054.3,
-        "fall_pct": -42.32,
+        "current_price": 1051.5,
+        "low_52w": 1044.4,
+        "fall_pct": -42.73,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "SBICARD",
         "sector": "Financial Services",
         "old_price": 903.24,
-        "current_price": 533.5,
+        "current_price": 530.0,
         "low_52w": 519.05,
-        "fall_pct": -40.93,
+        "fall_pct": -41.32,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "RAILTEL",
         "sector": "Communication Services",
         "old_price": 382.99,
-        "current_price": 231.85,
+        "current_price": 231.03,
         "low_52w": 219.89,
-        "fall_pct": -39.46,
+        "fall_pct": -39.68,
+        "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "PFC",
+        "sector": "Financial Services",
+        "old_price": 470.95,
+        "current_price": 307.5,
+        "low_52w": 299.0,
+        "fall_pct": -34.71,
+        "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "ADANIGREEN",
+        "sector": "Utilities",
+        "old_price": 1631.5,
+        "current_price": 1066.0,
+        "low_52w": 765.0,
+        "fall_pct": -34.66,
+        "buy_signal": "Strong Buy"
+      },
+      {
+        "symbol": "NCC",
+        "sector": "Industrials",
+        "old_price": 169.16,
+        "current_price": 111.02,
+        "low_52w": 109.8,
+        "fall_pct": -34.37,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "POLICYBZR",
         "sector": "Financial Services",
         "old_price": 1924.9,
-        "current_price": 1252.4,
+        "current_price": 1264.9,
         "low_52w": 916.0,
-        "fall_pct": -34.94,
+        "fall_pct": -34.29,
         "buy_signal": "Strong Buy"
-      },
-      {
-        "symbol": "ADANIGREEN",
-        "sector": "Utilities",
-        "old_price": 1631.5,
-        "current_price": 1065.7,
-        "low_52w": 765.0,
-        "fall_pct": -34.68,
-        "buy_signal": "Strong Buy"
-      },
-      {
-        "symbol": "PFC",
-        "sector": "Financial Services",
-        "old_price": 470.95,
-        "current_price": 309.05,
-        "low_52w": 299.0,
-        "fall_pct": -34.38,
-        "buy_signal": "Avoid"
       },
       {
         "symbol": "INFY",
         "sector": "Technology",
         "old_price": 1653.52,
-        "current_price": 1086.5,
+        "current_price": 1088.5,
         "low_52w": 958.44,
-        "fall_pct": -34.29,
+        "fall_pct": -34.17,
+        "buy_signal": "Strong Buy"
+      },
+      {
+        "symbol": "IDEA",
+        "sector": "Communication Services",
+        "old_price": 15.79,
+        "current_price": 10.54,
+        "low_52w": 8.13,
+        "fall_pct": -33.25,
         "buy_signal": "Strong Buy"
       },
       {
         "symbol": "HUDCO",
         "sector": "Financial Services",
         "old_price": 230.31,
-        "current_price": 151.78,
+        "current_price": 153.96,
         "low_52w": 140.68,
-        "fall_pct": -34.1,
+        "fall_pct": -33.15,
         "buy_signal": "Hold"
-      },
-      {
-        "symbol": "NCC",
-        "sector": "Industrials",
-        "old_price": 169.16,
-        "current_price": 113.01,
-        "low_52w": 109.8,
-        "fall_pct": -33.19,
-        "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "IDEA",
-        "sector": "Communication Services",
-        "old_price": 15.79,
-        "current_price": 10.74,
-        "low_52w": 8.13,
-        "fall_pct": -31.98,
-        "buy_signal": "Strong Buy"
       },
       {
         "symbol": "TATAPOWER",
         "sector": "Utilities",
         "old_price": 462.04,
-        "current_price": 317.0,
+        "current_price": 316.15,
         "low_52w": 313.5,
-        "fall_pct": -31.39,
+        "fall_pct": -31.57,
         "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "SJVN",
-        "sector": "Utilities",
-        "old_price": 86.98,
-        "current_price": 59.71,
-        "low_52w": 46.08,
-        "fall_pct": -31.35,
-        "buy_signal": "Strong Buy"
       },
       {
         "symbol": "WIPRO",
         "sector": "Technology",
         "old_price": 262.64,
-        "current_price": 182.28,
+        "current_price": 183.18,
         "low_52w": 156.79,
-        "fall_pct": -30.6,
+        "fall_pct": -30.25,
         "buy_signal": "Strong Buy"
       },
       {
         "symbol": "ONGC",
         "sector": "Energy",
         "old_price": 295.76,
-        "current_price": 216.15,
+        "current_price": 216.0,
         "low_52w": 211.08,
-        "fall_pct": -26.92,
+        "fall_pct": -26.97,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "ADANIPOWER",
         "sector": "Utilities",
         "old_price": 254.2,
-        "current_price": 188.34,
+        "current_price": 186.9,
         "low_52w": 128.1,
-        "fall_pct": -25.91,
+        "fall_pct": -26.48,
         "buy_signal": "Buy"
+      },
+      {
+        "symbol": "RECLTD",
+        "sector": "Financial Services",
+        "old_price": 376.84,
+        "current_price": 279.5,
+        "low_52w": 274.35,
+        "fall_pct": -25.83,
+        "buy_signal": "Avoid"
       }
     ],
     "jan26": [
@@ -270,353 +270,344 @@
         "symbol": "COCHINSHIP",
         "sector": "Industrials",
         "old_price": 1836.04,
-        "current_price": 1059.0,
-        "low_52w": 1054.3,
-        "fall_pct": -42.32,
+        "current_price": 1051.5,
+        "low_52w": 1044.4,
+        "fall_pct": -42.73,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "SBICARD",
         "sector": "Financial Services",
         "old_price": 903.24,
-        "current_price": 533.5,
+        "current_price": 530.0,
         "low_52w": 519.05,
-        "fall_pct": -40.93,
+        "fall_pct": -41.32,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "RAILTEL",
         "sector": "Communication Services",
         "old_price": 382.99,
-        "current_price": 231.85,
+        "current_price": 231.03,
         "low_52w": 219.89,
-        "fall_pct": -39.46,
+        "fall_pct": -39.68,
+        "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "PFC",
+        "sector": "Financial Services",
+        "old_price": 470.95,
+        "current_price": 307.5,
+        "low_52w": 299.0,
+        "fall_pct": -34.71,
+        "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "ADANIGREEN",
+        "sector": "Utilities",
+        "old_price": 1631.5,
+        "current_price": 1066.0,
+        "low_52w": 765.0,
+        "fall_pct": -34.66,
+        "buy_signal": "Strong Buy"
+      },
+      {
+        "symbol": "NCC",
+        "sector": "Industrials",
+        "old_price": 169.16,
+        "current_price": 111.02,
+        "low_52w": 109.8,
+        "fall_pct": -34.37,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "POLICYBZR",
         "sector": "Financial Services",
         "old_price": 1924.9,
-        "current_price": 1252.4,
+        "current_price": 1264.9,
         "low_52w": 916.0,
-        "fall_pct": -34.94,
+        "fall_pct": -34.29,
         "buy_signal": "Strong Buy"
-      },
-      {
-        "symbol": "ADANIGREEN",
-        "sector": "Utilities",
-        "old_price": 1631.5,
-        "current_price": 1065.7,
-        "low_52w": 765.0,
-        "fall_pct": -34.68,
-        "buy_signal": "Strong Buy"
-      },
-      {
-        "symbol": "PFC",
-        "sector": "Financial Services",
-        "old_price": 470.95,
-        "current_price": 309.05,
-        "low_52w": 299.0,
-        "fall_pct": -34.38,
-        "buy_signal": "Avoid"
       },
       {
         "symbol": "INFY",
         "sector": "Technology",
         "old_price": 1653.52,
-        "current_price": 1086.5,
+        "current_price": 1088.5,
         "low_52w": 958.44,
-        "fall_pct": -34.29,
+        "fall_pct": -34.17,
+        "buy_signal": "Strong Buy"
+      },
+      {
+        "symbol": "IDEA",
+        "sector": "Communication Services",
+        "old_price": 15.79,
+        "current_price": 10.54,
+        "low_52w": 8.13,
+        "fall_pct": -33.25,
         "buy_signal": "Strong Buy"
       },
       {
         "symbol": "HUDCO",
         "sector": "Financial Services",
         "old_price": 230.31,
-        "current_price": 151.78,
+        "current_price": 153.96,
         "low_52w": 140.68,
-        "fall_pct": -34.1,
+        "fall_pct": -33.15,
         "buy_signal": "Hold"
-      },
-      {
-        "symbol": "NCC",
-        "sector": "Industrials",
-        "old_price": 169.16,
-        "current_price": 113.01,
-        "low_52w": 109.8,
-        "fall_pct": -33.19,
-        "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "IDEA",
-        "sector": "Communication Services",
-        "old_price": 15.79,
-        "current_price": 10.74,
-        "low_52w": 8.13,
-        "fall_pct": -31.98,
-        "buy_signal": "Strong Buy"
       },
       {
         "symbol": "TATAPOWER",
         "sector": "Utilities",
         "old_price": 462.04,
-        "current_price": 317.0,
+        "current_price": 316.15,
         "low_52w": 313.5,
-        "fall_pct": -31.39,
+        "fall_pct": -31.57,
         "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "SJVN",
-        "sector": "Utilities",
-        "old_price": 86.98,
-        "current_price": 59.71,
-        "low_52w": 46.08,
-        "fall_pct": -31.35,
-        "buy_signal": "Strong Buy"
       },
       {
         "symbol": "WIPRO",
         "sector": "Technology",
         "old_price": 262.64,
-        "current_price": 182.28,
+        "current_price": 183.18,
         "low_52w": 156.79,
-        "fall_pct": -30.6,
+        "fall_pct": -30.25,
         "buy_signal": "Strong Buy"
       },
       {
         "symbol": "ONGC",
         "sector": "Energy",
         "old_price": 295.76,
-        "current_price": 216.15,
+        "current_price": 216.0,
         "low_52w": 211.08,
-        "fall_pct": -26.92,
+        "fall_pct": -26.97,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "ADANIPOWER",
         "sector": "Utilities",
         "old_price": 254.2,
-        "current_price": 188.34,
+        "current_price": 186.9,
         "low_52w": 128.1,
-        "fall_pct": -25.91,
-        "buy_signal": "Buy"
-      },
-      {
-        "symbol": "BPCL",
-        "sector": "Energy",
-        "old_price": 391.65,
-        "current_price": 291.8,
-        "low_52w": 266.6,
-        "fall_pct": -25.49,
+        "fall_pct": -26.48,
         "buy_signal": "Buy"
       },
       {
         "symbol": "RECLTD",
         "sector": "Financial Services",
         "old_price": 376.84,
-        "current_price": 281.6,
+        "current_price": 279.5,
         "low_52w": 274.35,
-        "fall_pct": -25.27,
+        "fall_pct": -25.83,
         "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "MARUTI",
+        "sector": "Consumer Cyclical",
+        "old_price": 17197.29,
+        "current_price": 12963.0,
+        "low_52w": 10985.0,
+        "fall_pct": -24.62,
+        "buy_signal": "Buy"
       },
       {
         "symbol": "TCS",
         "sector": "Technology",
         "old_price": 3269.78,
-        "current_price": 2490.9,
+        "current_price": 2470.7,
         "low_52w": 1955.62,
-        "fall_pct": -23.82,
+        "fall_pct": -24.44,
         "buy_signal": "Buy"
       },
       {
         "symbol": "RELIANCE",
         "sector": "Energy",
         "old_price": 1604.38,
-        "current_price": 1226.4,
+        "current_price": 1221.0,
         "low_52w": 1152.2,
-        "fall_pct": -23.56,
+        "fall_pct": -23.9,
         "buy_signal": "Hold"
       },
       {
-        "symbol": "MARUTI",
-        "sector": "Consumer Cyclical",
-        "old_price": 17197.29,
-        "current_price": 13204.0,
-        "low_52w": 10985.0,
-        "fall_pct": -23.22,
-        "buy_signal": "Buy"
-      }
-    ],
-    "may25": [
-      {
-        "symbol": "PFC",
-        "sector": "Financial Services",
-        "old_price": 470.95,
-        "current_price": 309.05,
-        "low_52w": 299.0,
-        "fall_pct": -34.38,
-        "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "INFY",
+        "symbol": "MPHASIS",
         "sector": "Technology",
-        "old_price": 1653.52,
-        "current_price": 1086.5,
-        "low_52w": 958.44,
-        "fall_pct": -34.29,
-        "buy_signal": "Strong Buy"
-      },
-      {
-        "symbol": "HUDCO",
-        "sector": "Financial Services",
-        "old_price": 230.31,
-        "current_price": 151.78,
-        "low_52w": 140.68,
-        "fall_pct": -34.1,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "NCC",
-        "sector": "Industrials",
-        "old_price": 169.16,
-        "current_price": 113.01,
-        "low_52w": 109.8,
-        "fall_pct": -33.19,
-        "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "IDEA",
-        "sector": "Communication Services",
-        "old_price": 15.79,
-        "current_price": 10.74,
-        "low_52w": 8.13,
-        "fall_pct": -31.98,
-        "buy_signal": "Strong Buy"
-      },
-      {
-        "symbol": "TATAPOWER",
-        "sector": "Utilities",
-        "old_price": 462.04,
-        "current_price": 317.0,
-        "low_52w": 313.5,
-        "fall_pct": -31.39,
-        "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "SJVN",
-        "sector": "Utilities",
-        "old_price": 86.98,
-        "current_price": 59.71,
-        "low_52w": 46.08,
-        "fall_pct": -31.35,
-        "buy_signal": "Strong Buy"
-      },
-      {
-        "symbol": "WIPRO",
-        "sector": "Technology",
-        "old_price": 262.64,
-        "current_price": 182.28,
-        "low_52w": 156.79,
-        "fall_pct": -30.6,
-        "buy_signal": "Strong Buy"
-      },
-      {
-        "symbol": "ONGC",
-        "sector": "Energy",
-        "old_price": 295.76,
-        "current_price": 216.15,
-        "low_52w": 211.08,
-        "fall_pct": -26.92,
-        "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "ADANIPOWER",
-        "sector": "Utilities",
-        "old_price": 254.2,
-        "current_price": 188.34,
-        "low_52w": 128.1,
-        "fall_pct": -25.91,
-        "buy_signal": "Buy"
-      },
-      {
-        "symbol": "BPCL",
-        "sector": "Energy",
-        "old_price": 391.65,
-        "current_price": 291.8,
-        "low_52w": 266.6,
-        "fall_pct": -25.49,
-        "buy_signal": "Buy"
-      },
-      {
-        "symbol": "RECLTD",
-        "sector": "Financial Services",
-        "old_price": 376.84,
-        "current_price": 281.6,
-        "low_52w": 274.35,
-        "fall_pct": -25.27,
-        "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "TCS",
-        "sector": "Technology",
-        "old_price": 3269.78,
-        "current_price": 2490.9,
-        "low_52w": 1955.62,
-        "fall_pct": -23.82,
-        "buy_signal": "Buy"
-      },
-      {
-        "symbol": "RELIANCE",
-        "sector": "Energy",
-        "old_price": 1604.38,
-        "current_price": 1226.4,
-        "low_52w": 1152.2,
-        "fall_pct": -23.56,
-        "buy_signal": "Hold"
-      },
-      {
-        "symbol": "MARUTI",
-        "sector": "Consumer Cyclical",
-        "old_price": 17197.29,
-        "current_price": 13204.0,
-        "low_52w": 10985.0,
-        "fall_pct": -23.22,
+        "old_price": 2897.32,
+        "current_price": 2256.7,
+        "low_52w": 1960.44,
+        "fall_pct": -22.11,
         "buy_signal": "Buy"
       },
       {
         "symbol": "NTPC",
         "sector": "Utilities",
         "old_price": 406.09,
-        "current_price": 317.35,
+        "current_price": 317.0,
         "low_52w": 289.28,
-        "fall_pct": -21.85,
+        "fall_pct": -21.94,
         "buy_signal": "Buy"
+      }
+    ],
+    "may25": [
+      {
+        "symbol": "NCC",
+        "sector": "Industrials",
+        "old_price": 169.16,
+        "current_price": 111.02,
+        "low_52w": 109.8,
+        "fall_pct": -34.37,
+        "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "POLICYBZR",
+        "sector": "Financial Services",
+        "old_price": 1924.9,
+        "current_price": 1264.9,
+        "low_52w": 916.0,
+        "fall_pct": -34.29,
+        "buy_signal": "Strong Buy"
+      },
+      {
+        "symbol": "INFY",
+        "sector": "Technology",
+        "old_price": 1653.52,
+        "current_price": 1088.5,
+        "low_52w": 958.44,
+        "fall_pct": -34.17,
+        "buy_signal": "Strong Buy"
+      },
+      {
+        "symbol": "IDEA",
+        "sector": "Communication Services",
+        "old_price": 15.79,
+        "current_price": 10.54,
+        "low_52w": 8.13,
+        "fall_pct": -33.25,
+        "buy_signal": "Strong Buy"
+      },
+      {
+        "symbol": "HUDCO",
+        "sector": "Financial Services",
+        "old_price": 230.31,
+        "current_price": 153.96,
+        "low_52w": 140.68,
+        "fall_pct": -33.15,
+        "buy_signal": "Hold"
+      },
+      {
+        "symbol": "TATAPOWER",
+        "sector": "Utilities",
+        "old_price": 462.04,
+        "current_price": 316.15,
+        "low_52w": 313.5,
+        "fall_pct": -31.57,
+        "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "WIPRO",
+        "sector": "Technology",
+        "old_price": 262.64,
+        "current_price": 183.18,
+        "low_52w": 156.79,
+        "fall_pct": -30.25,
+        "buy_signal": "Strong Buy"
+      },
+      {
+        "symbol": "ONGC",
+        "sector": "Energy",
+        "old_price": 295.76,
+        "current_price": 216.0,
+        "low_52w": 211.08,
+        "fall_pct": -26.97,
+        "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "ADANIPOWER",
+        "sector": "Utilities",
+        "old_price": 254.2,
+        "current_price": 186.9,
+        "low_52w": 128.1,
+        "fall_pct": -26.48,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "RECLTD",
+        "sector": "Financial Services",
+        "old_price": 376.84,
+        "current_price": 279.5,
+        "low_52w": 274.35,
+        "fall_pct": -25.83,
+        "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "MARUTI",
+        "sector": "Consumer Cyclical",
+        "old_price": 17197.29,
+        "current_price": 12963.0,
+        "low_52w": 10985.0,
+        "fall_pct": -24.62,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "TCS",
+        "sector": "Technology",
+        "old_price": 3269.78,
+        "current_price": 2470.7,
+        "low_52w": 1955.62,
+        "fall_pct": -24.44,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "RELIANCE",
+        "sector": "Energy",
+        "old_price": 1604.38,
+        "current_price": 1221.0,
+        "low_52w": 1152.2,
+        "fall_pct": -23.9,
+        "buy_signal": "Hold"
       },
       {
         "symbol": "MPHASIS",
         "sector": "Technology",
         "old_price": 2897.32,
-        "current_price": 2274.0,
+        "current_price": 2256.7,
         "low_52w": 1960.44,
-        "fall_pct": -21.51,
+        "fall_pct": -22.11,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "NTPC",
+        "sector": "Utilities",
+        "old_price": 406.09,
+        "current_price": 317.0,
+        "low_52w": 289.28,
+        "fall_pct": -21.94,
         "buy_signal": "Buy"
       },
       {
         "symbol": "IOC",
         "sector": "Energy",
-        "old_price": 184.96,
-        "current_price": 147.32,
-        "low_52w": 124.92,
-        "fall_pct": -20.35,
+        "old_price": 181.18,
+        "current_price": 144.0,
+        "low_52w": 122.37,
+        "fall_pct": -20.52,
         "buy_signal": "Buy"
       },
       {
         "symbol": "IREDA",
         "sector": "Financial Services",
         "old_price": 147.71,
-        "current_price": 119.15,
+        "current_price": 117.85,
         "low_52w": 98.78,
-        "fall_pct": -19.33,
+        "fall_pct": -20.21,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "HCLTECH",
+        "sector": "Technology",
+        "old_price": 1713.75,
+        "current_price": 1399.9,
+        "low_52w": 1010.59,
+        "fall_pct": -18.31,
         "buy_signal": "Hold"
       },
       {
@@ -626,6 +617,15 @@
         "current_price": 382.2,
         "low_52w": 370.82,
         "fall_pct": -18.1,
+        "buy_signal": "Hold"
+      },
+      {
+        "symbol": "PAYTM",
+        "sector": "Technology",
+        "old_price": 1960.0,
+        "current_price": 1624.8,
+        "low_52w": 930.6,
+        "fall_pct": -17.1,
         "buy_signal": "Hold"
       }
     ],
@@ -634,126 +634,117 @@
         "symbol": "TATAPOWER",
         "sector": "Utilities",
         "old_price": 462.04,
-        "current_price": 317.0,
+        "current_price": 316.15,
         "low_52w": 313.5,
-        "fall_pct": -31.39,
+        "fall_pct": -31.57,
         "buy_signal": "Avoid"
-      },
-      {
-        "symbol": "SJVN",
-        "sector": "Utilities",
-        "old_price": 86.98,
-        "current_price": 59.71,
-        "low_52w": 46.08,
-        "fall_pct": -31.35,
-        "buy_signal": "Strong Buy"
       },
       {
         "symbol": "WIPRO",
         "sector": "Technology",
         "old_price": 262.64,
-        "current_price": 182.28,
+        "current_price": 183.18,
         "low_52w": 156.79,
-        "fall_pct": -30.6,
+        "fall_pct": -30.25,
         "buy_signal": "Strong Buy"
       },
       {
         "symbol": "ONGC",
         "sector": "Energy",
         "old_price": 295.76,
-        "current_price": 216.15,
+        "current_price": 216.0,
         "low_52w": 211.08,
-        "fall_pct": -26.92,
+        "fall_pct": -26.97,
         "buy_signal": "Avoid"
       },
       {
         "symbol": "ADANIPOWER",
         "sector": "Utilities",
         "old_price": 254.2,
-        "current_price": 188.34,
+        "current_price": 186.9,
         "low_52w": 128.1,
-        "fall_pct": -25.91,
-        "buy_signal": "Buy"
-      },
-      {
-        "symbol": "BPCL",
-        "sector": "Energy",
-        "old_price": 391.65,
-        "current_price": 291.8,
-        "low_52w": 266.6,
-        "fall_pct": -25.49,
+        "fall_pct": -26.48,
         "buy_signal": "Buy"
       },
       {
         "symbol": "RECLTD",
         "sector": "Financial Services",
         "old_price": 376.84,
-        "current_price": 281.6,
+        "current_price": 279.5,
         "low_52w": 274.35,
-        "fall_pct": -25.27,
+        "fall_pct": -25.83,
         "buy_signal": "Avoid"
+      },
+      {
+        "symbol": "MARUTI",
+        "sector": "Consumer Cyclical",
+        "old_price": 17197.29,
+        "current_price": 12963.0,
+        "low_52w": 10985.0,
+        "fall_pct": -24.62,
+        "buy_signal": "Buy"
       },
       {
         "symbol": "TCS",
         "sector": "Technology",
         "old_price": 3269.78,
-        "current_price": 2490.9,
+        "current_price": 2470.7,
         "low_52w": 1955.62,
-        "fall_pct": -23.82,
+        "fall_pct": -24.44,
         "buy_signal": "Buy"
       },
       {
         "symbol": "RELIANCE",
         "sector": "Energy",
         "old_price": 1604.38,
-        "current_price": 1226.4,
+        "current_price": 1221.0,
         "low_52w": 1152.2,
-        "fall_pct": -23.56,
+        "fall_pct": -23.9,
         "buy_signal": "Hold"
       },
       {
-        "symbol": "MARUTI",
-        "sector": "Consumer Cyclical",
-        "old_price": 17197.29,
-        "current_price": 13204.0,
-        "low_52w": 10985.0,
-        "fall_pct": -23.22,
+        "symbol": "MPHASIS",
+        "sector": "Technology",
+        "old_price": 2897.32,
+        "current_price": 2256.7,
+        "low_52w": 1960.44,
+        "fall_pct": -22.11,
         "buy_signal": "Buy"
       },
       {
         "symbol": "NTPC",
         "sector": "Utilities",
         "old_price": 406.09,
-        "current_price": 317.35,
+        "current_price": 317.0,
         "low_52w": 289.28,
-        "fall_pct": -21.85,
-        "buy_signal": "Buy"
-      },
-      {
-        "symbol": "MPHASIS",
-        "sector": "Technology",
-        "old_price": 2897.32,
-        "current_price": 2274.0,
-        "low_52w": 1960.44,
-        "fall_pct": -21.51,
+        "fall_pct": -21.94,
         "buy_signal": "Buy"
       },
       {
         "symbol": "IOC",
         "sector": "Energy",
-        "old_price": 184.96,
-        "current_price": 147.32,
-        "low_52w": 124.92,
-        "fall_pct": -20.35,
+        "old_price": 181.18,
+        "current_price": 144.0,
+        "low_52w": 122.37,
+        "fall_pct": -20.52,
         "buy_signal": "Buy"
       },
       {
         "symbol": "IREDA",
         "sector": "Financial Services",
         "old_price": 147.71,
-        "current_price": 119.15,
+        "current_price": 117.85,
         "low_52w": 98.78,
-        "fall_pct": -19.33,
+        "fall_pct": -20.21,
+        "buy_signal": "Buy"
+      },
+      {
+        "symbol": "HCLTECH",
+        "sector": "Technology",
+        "old_price": 1713.75,
+        "current_price": 1399.9,
+        "low_52w": 1010.59,
+        "fall_pct": -18.31,
         "buy_signal": "Hold"
       },
       {
@@ -766,48 +757,57 @@
         "buy_signal": "Hold"
       },
       {
-        "symbol": "HCLTECH",
-        "sector": "Technology",
-        "old_price": 1713.75,
-        "current_price": 1406.8,
-        "low_52w": 1010.59,
-        "fall_pct": -17.91,
-        "buy_signal": "Hold"
-      },
-      {
         "symbol": "PAYTM",
         "sector": "Technology",
         "old_price": 1960.0,
-        "current_price": 1621.3,
+        "current_price": 1624.8,
         "low_52w": 930.6,
-        "fall_pct": -17.28,
+        "fall_pct": -17.1,
         "buy_signal": "Hold"
       },
       {
         "symbol": "POWERGRID",
         "sector": "Utilities",
         "old_price": 319.73,
-        "current_price": 267.7,
+        "current_price": 266.7,
         "low_52w": 239.52,
-        "fall_pct": -16.27,
+        "fall_pct": -16.59,
         "buy_signal": "Hold"
       },
       {
         "symbol": "HDFCBANK",
         "sector": "Financial Services",
         "old_price": 990.03,
-        "current_price": 862.15,
+        "current_price": 850.75,
         "low_52w": 669.2,
-        "fall_pct": -12.92,
+        "fall_pct": -14.07,
         "buy_signal": "Hold"
       },
       {
-        "symbol": "DELHIVERY",
-        "sector": "Industrials",
-        "old_price": 524.0,
-        "current_price": 459.15,
-        "low_52w": 364.65,
-        "fall_pct": -12.38,
+        "symbol": "NHPC",
+        "sector": "Utilities",
+        "old_price": 86.59,
+        "current_price": 76.54,
+        "low_52w": 68.79,
+        "fall_pct": -11.61,
+        "buy_signal": "Hold"
+      },
+      {
+        "symbol": "SBIN",
+        "sector": "Financial Services",
+        "old_price": 1212.84,
+        "current_price": 1085.1,
+        "low_52w": 933.9,
+        "fall_pct": -10.53,
+        "buy_signal": "Hold"
+      },
+      {
+        "symbol": "GAIL",
+        "sector": "Utilities",
+        "old_price": 197.56,
+        "current_price": 179.0,
+        "low_52w": 130.38,
+        "fall_pct": -9.39,
         "buy_signal": "Hold"
       }
     ]
@@ -817,12 +817,12 @@
       {
         "symbol": "INFY",
         "sector": "IT",
-        "current_price": 1086.5,
+        "current_price": 1088.5,
         "high_52w": 1653.52,
         "low_52w": 958.44,
-        "fall_pct": -34.29,
-        "rsi": 22.1,
-        "target_price": 1358.12,
+        "fall_pct": -34.17,
+        "rsi": 22.3,
+        "target_price": 1360.62,
         "upside_pct": 25,
         "signal": "Strong Buy",
         "reason": "Large deal momentum",
@@ -831,12 +831,12 @@
       {
         "symbol": "WIPRO",
         "sector": "IT",
-        "current_price": 182.27,
+        "current_price": 183.18,
         "high_52w": 262.64,
         "low_52w": 156.79,
-        "fall_pct": -30.6,
-        "rsi": 18.4,
-        "target_price": 227.84,
+        "fall_pct": -30.25,
+        "rsi": 18.9,
+        "target_price": 228.97,
         "upside_pct": 25,
         "signal": "Strong Buy",
         "reason": "Margin recovery focus",
@@ -845,12 +845,12 @@
       {
         "symbol": "IDEA",
         "sector": "Telecom",
-        "current_price": 10.73,
+        "current_price": 10.54,
         "high_52w": 15.79,
         "low_52w": 8.13,
-        "fall_pct": -32.05,
-        "rsi": 11.9,
-        "target_price": 13.41,
+        "fall_pct": -33.25,
+        "rsi": 10.6,
+        "target_price": 13.17,
         "upside_pct": 25,
         "signal": "Strong Buy",
         "reason": "Debt restructuring risk",
@@ -859,12 +859,12 @@
       {
         "symbol": "TCS",
         "sector": "IT",
-        "current_price": 2489.0,
+        "current_price": 2470.7,
         "high_52w": 3269.78,
         "low_52w": 1955.62,
-        "fall_pct": -23.88,
-        "rsi": 29.0,
-        "target_price": 2937.02,
+        "fall_pct": -24.44,
+        "rsi": 27.8,
+        "target_price": 2915.43,
         "upside_pct": 18,
         "signal": "Buy",
         "reason": "Stable deal wins, AI investments",
@@ -873,12 +873,12 @@
       {
         "symbol": "HCLTECH",
         "sector": "IT",
-        "current_price": 1406.4,
+        "current_price": 1399.9,
         "high_52w": 1713.75,
         "low_52w": 1010.59,
-        "fall_pct": -17.93,
-        "rsi": 27.6,
-        "target_price": 1659.55,
+        "fall_pct": -18.31,
+        "rsi": 27.1,
+        "target_price": 1651.88,
         "upside_pct": 18,
         "signal": "Buy",
         "reason": "Products and services mix",
@@ -887,12 +887,12 @@
       {
         "symbol": "NTPC",
         "sector": "Power",
-        "current_price": 317.35,
+        "current_price": 317.0,
         "high_52w": 406.09,
         "low_52w": 289.28,
-        "fall_pct": -21.85,
-        "rsi": 42.4,
-        "target_price": 374.47,
+        "fall_pct": -21.94,
+        "rsi": 41.9,
+        "target_price": 374.06,
         "upside_pct": 18,
         "signal": "Buy",
         "reason": "Capacity addition",
@@ -901,12 +901,12 @@
       {
         "symbol": "POWERGRID",
         "sector": "Power",
-        "current_price": 267.7,
+        "current_price": 266.7,
         "high_52w": 319.73,
         "low_52w": 239.52,
-        "fall_pct": -16.27,
-        "rsi": 58.1,
-        "target_price": 315.89,
+        "fall_pct": -16.59,
+        "rsi": 56.3,
+        "target_price": 314.71,
         "upside_pct": 18,
         "signal": "Buy",
         "reason": "Transmission monopoly",
@@ -915,12 +915,12 @@
       {
         "symbol": "MARUTI",
         "sector": "Auto",
-        "current_price": 13204.0,
+        "current_price": 12963.0,
         "high_52w": 17197.29,
         "low_52w": 10985.0,
-        "fall_pct": -23.22,
-        "rsi": 33.7,
-        "target_price": 15580.72,
+        "fall_pct": -24.62,
+        "rsi": 26.8,
+        "target_price": 15296.34,
         "upside_pct": 18,
         "signal": "Buy",
         "reason": "SUV portfolio expansion",
@@ -929,29 +929,29 @@
       {
         "symbol": "HDFCBANK",
         "sector": "Banking",
-        "current_price": 862.15,
+        "current_price": 850.75,
         "high_52w": 990.03,
         "low_52w": 669.2,
-        "fall_pct": -12.92,
-        "rsi": 43.8,
-        "target_price": 965.61,
+        "fall_pct": -14.07,
+        "rsi": 36.1,
+        "target_price": 952.84,
         "upside_pct": 12,
         "signal": "Buy",
         "reason": "Strong fundamentals, market leader",
         "timeframe": "3-6 months"
       },
       {
-        "symbol": "BHARTIARTL",
-        "sector": "Telecom",
-        "current_price": 1949.6,
-        "high_52w": 2172.9,
-        "low_52w": 1718.87,
-        "fall_pct": -10.28,
-        "rsi": 31.3,
-        "target_price": 2183.55,
+        "symbol": "SBIN",
+        "sector": "Banking",
+        "current_price": 1085.1,
+        "high_52w": 1212.84,
+        "low_52w": 933.9,
+        "fall_pct": -10.53,
+        "rsi": 40.1,
+        "target_price": 1215.31,
         "upside_pct": 12,
         "signal": "Buy",
-        "reason": "ARPU improvement, 5G",
+        "reason": "PSU bank recovery play",
         "timeframe": "3-6 months"
       }
     ],
@@ -959,37 +959,37 @@
       {
         "symbol": "SUZLON",
         "sector": "Renewable",
-        "current_price": 31.75,
+        "current_price": 32.0,
         "high_52w": 60.45,
         "low_52w": 30.53,
-        "fall_pct": -47.48,
-        "rsi": 27.5,
+        "fall_pct": -47.06,
+        "rsi": 28.5,
         "risk_level": "High",
-        "downside_pct": 14.2,
+        "downside_pct": 14.1,
         "signal": "Avoid",
         "reason": "Wind energy revival"
       },
       {
         "symbol": "TATAPOWER",
         "sector": "Power",
-        "current_price": 317.0,
+        "current_price": 316.15,
         "high_52w": 462.04,
         "low_52w": 313.5,
-        "fall_pct": -31.39,
-        "rsi": 30.3,
+        "fall_pct": -31.57,
+        "rsi": 29.3,
         "risk_level": "High",
-        "downside_pct": 9.4,
+        "downside_pct": 9.5,
         "signal": "Avoid",
         "reason": "Clean energy transition"
       },
       {
         "symbol": "ONGC",
         "sector": "Oil & Gas",
-        "current_price": 216.15,
+        "current_price": 216.0,
         "high_52w": 295.76,
         "low_52w": 211.08,
-        "fall_pct": -26.92,
-        "rsi": 25.7,
+        "fall_pct": -26.97,
+        "rsi": 25.5,
         "risk_level": "High",
         "downside_pct": 8.1,
         "signal": "Avoid",
@@ -998,37 +998,24 @@
       {
         "symbol": "ICICIBANK",
         "sector": "Banking",
-        "current_price": 1654.5,
+        "current_price": 1642.1,
         "high_52w": 1685.1,
         "low_52w": 1177.67,
-        "fall_pct": -1.82,
-        "rsi": 46.6,
+        "fall_pct": -2.55,
+        "rsi": 42.8,
         "risk_level": "Low",
         "downside_pct": 8,
         "signal": "Hold",
         "reason": "Digital banking growth"
       },
       {
-        "symbol": "SBIN",
-        "sector": "Banking",
-        "current_price": 1098.1,
-        "high_52w": 1212.84,
-        "low_52w": 933.9,
-        "fall_pct": -9.46,
-        "rsi": 43.0,
-        "risk_level": "Low",
-        "downside_pct": 8,
-        "signal": "Hold",
-        "reason": "PSU bank recovery play"
-      },
-      {
         "symbol": "KOTAKBANK",
         "sector": "Banking",
-        "current_price": 517.9,
+        "current_price": 516.0,
         "high_52w": 537.05,
         "low_52w": 344.9,
-        "fall_pct": -3.57,
-        "rsi": 49.2,
+        "fall_pct": -3.92,
+        "rsi": 47.3,
         "risk_level": "Low",
         "downside_pct": 8,
         "signal": "Hold",
@@ -1037,11 +1024,11 @@
       {
         "symbol": "AXISBANK",
         "sector": "Banking",
-        "current_price": 1408.1,
+        "current_price": 1394.9,
         "high_52w": 1481.0,
         "low_52w": 1149.41,
-        "fall_pct": -4.92,
-        "rsi": 44.2,
+        "fall_pct": -5.81,
+        "rsi": 39.4,
         "risk_level": "Low",
         "downside_pct": 8,
         "signal": "Hold",
@@ -1050,32 +1037,45 @@
       {
         "symbol": "TECHM",
         "sector": "IT",
-        "current_price": 900.95,
+        "current_price": NaN,
         "high_52w": 978.9,
         "low_52w": 630.32,
-        "fall_pct": -7.96,
-        "rsi": 34.4,
+        "fall_pct": NaN,
+        "rsi": 35.1,
         "risk_level": "Low",
         "downside_pct": 8,
         "signal": "Hold",
         "reason": "5G and enterprise growth"
+      },
+      {
+        "symbol": "M&M",
+        "sector": "Auto",
+        "current_price": 3457.2,
+        "high_52w": 3799.99,
+        "low_52w": 2744.3,
+        "fall_pct": -9.02,
+        "rsi": 56.8,
+        "risk_level": "Low",
+        "downside_pct": 8,
+        "signal": "Hold",
+        "reason": "Farm + auto strength"
       }
     ]
   },
   "fii_dii": {
     "last_sessions": [
       {
-        "date": "29 Dec 2026",
+        "date": "30 Dec 2026",
         "fii_net": 672.09,
         "dii_net": 410.05
       },
       {
-        "date": "28 Dec 2026",
+        "date": "29 Dec 2026",
         "fii_net": -1711.19,
         "dii_net": 955.9
       },
       {
-        "date": "27 Dec 2026",
+        "date": "28 Dec 2026",
         "fii_net": -2811.97,
         "dii_net": 4168.17
       }
@@ -1090,32 +1090,32 @@
     }
   },
   "market_outlook": {
-    "sentiment": "NEUTRAL",
-    "badge_class": "neutral",
-    "summary": "\ud83d\udcca Markets trading sideways with mixed global cues",
+    "sentiment": "BULLISH",
+    "badge_class": "bullish",
+    "summary": "\u26fd Crude oil down 2.0% - positive for India (import dependent)",
     "vix": {
-      "value": 12.9,
-      "change_pct": -0.42
+      "value": 13.1,
+      "change_pct": 1.16
     },
     "crude": {
-      "value": 80.92,
-      "change_pct": 0.0
+      "value": 78.28,
+      "change_pct": -2.02
     },
     "reasons": [
-      "\ud83d\udcca Markets trading sideways with mixed global cues"
+      "\u26fd Crude oil down 2.0% - positive for India (import dependent)"
     ],
     "factors": [
       {
-        "icon": "\ud83d\udcc9",
-        "label": "VIX 12.90",
-        "sublabel": "-0.4%",
-        "status": "positive"
+        "icon": "\ud83d\udcc8",
+        "label": "VIX 13.10",
+        "sublabel": "+1.2%",
+        "status": "neutral"
       },
       {
         "icon": "\u26fd",
-        "label": "Crude $80.92",
-        "sublabel": "+0.0%",
-        "status": "negative"
+        "label": "Crude $78.28",
+        "sublabel": "-2.0%",
+        "status": "positive"
       },
       {
         "icon": "\ud83c\uddfa\ud83c\uddf8",
@@ -1125,12 +1125,12 @@
       },
       {
         "icon": "\ud83d\udcca",
-        "label": "NASDAQ -0.4%",
+        "label": "NASDAQ -0.6%",
         "sublabel": "Tech Sentiment",
         "status": "negative"
       }
     ],
-    "score": 2
+    "score": 3
   },
   "predictions": [
     {
@@ -1140,8 +1140,8 @@
     },
     {
       "symbol": "TCS",
-      "direction": "UP",
-      "reason": "Stable deal pipeline, currency tailwinds"
+      "direction": "DOWN",
+      "reason": "Tech sector weakness affects sentiment"
     },
     {
       "symbol": "HDFCBANK",
@@ -1157,94 +1157,105 @@
   "news": {
     "top_stories": [
       {
-        "headline": "Tata Group's market cap falls Rs 3 lakh crore in 2026; TCS accounts for 88% of decline",
+        "headline": "Gold falls 1.4% as US-Cuba tensions, rising Treasury yields and Fed rate hike bets weigh",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/tata-group-s-market-cap-falls-rs-3-lakh-crore-in-2026-tcs-accounts-for-88-of-decline-14112587.html",
-        "sentiment": "negative",
-        "stocks": [
-          "TCS",
-          "TATA"
-        ],
-        "category": "general"
-      },
-      {
-        "headline": "US stocks fall as chip companies slump with China curbs in focus",
-        "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/us-stocks-fall-as-chip-companies-slump-with-china-curbs-in-focus-14112685.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/gold-falls-1-4-as-us-cuba-tensions-rising-treasury-yields-and-fed-rate-hike-bets-weigh-14113382.html",
         "sentiment": "negative",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "GIFT Nifty flat, signals cautious start for Sensex, Nifty; Asian markets rally, December F&O expiry in focus",
+        "headline": "Investors seek new winners in India as blue-chip bets unravel",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-flat-signals-cautious-start-for-sensex-nifty-asian-markets-rally-december-f-o-expiry-in-focus-14112758.html",
-        "sentiment": "positive",
+        "url": "https://www.moneycontrol.com/news/business/markets/investors-seek-new-winners-in-india-as-blue-chip-bets-unravel-14113403.html",
+        "sentiment": "neutral",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "Asia shares gain on hopes Cuba tensions will be brief",
+        "headline": "From Firmus Grid debacle to Jio blockbuster: Asia\u2019s IPOs of 2026",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/markets/global-markets/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-14112730.html",
-        "sentiment": "positive",
+        "url": "https://www.moneycontrol.com/news/business/ipo/from-firmus-grid-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026-14113398.html",
+        "sentiment": "neutral",
         "stocks": [],
         "category": "general"
       },
       {
-        "headline": "Korea\u2019s world-beating stock rally turns into AI cautionary tale",
+        "headline": "Stocks to Watch Today: Sagar Defence, JK Cement, Dixon Tech, Supreet Chemicals, Juniper Green Energy, NLC India, Ashoka Buildcon, Interarch Building in focus on 30 December",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/korea-s-world-beating-stock-rally-turns-into-ai-cautionary-tale-14112726.html",
-        "sentiment": "positive",
+        "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-sagar-defence-jk-cement-dixon-tech-supreet-chemicals-juniper-green-energy-nlc-india-ashoka-buildcon-interarch-building-in-focus-on-30-december-14113371.html",
+        "sentiment": "neutral",
+        "stocks": [],
+        "category": "general"
+      },
+      {
+        "headline": "Trade Setup for December 30: Top 15 things to know before the opening bell",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-30-top-15-things-to-know-before-the-opening-bell-14113312.html",
+        "sentiment": "neutral",
         "stocks": [],
         "category": "general"
       }
     ],
     "earnings": [],
-    "orders": [],
-    "regulatory": [
+    "orders": [
       {
-        "headline": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?",
+        "headline": "Bondada Engineering shares rise up to 8% on bagging Rs 5,600 crore BharatNet order",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
-        "sentiment": "neutral",
-        "stocks": [
-          "KOTAK",
-          "BAJAJ"
-        ],
-        "category": "regulatory"
+        "url": "https://www.moneycontrol.com/news/business/markets/bondada-engineering-shares-rise-up-to-8-on-bagging-rs-5-600-crore-bharatnet-order-14113192.html",
+        "sentiment": "positive",
+        "stocks": [],
+        "category": "orders"
       },
       {
-        "headline": "Trading Plan: Will Nifty 50 reclaim 25,400, Bank Nifty defend 63,200 on F&O expiry day?",
+        "headline": "Rejected Shark Tank deal, built Rs 400-crore business: How six college friends turned a peanut butter idea into Alpino",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/trading-plan-will-nifty-50-reclaim-25-400-bank-nifty-defend-63-200-on-f-o-expiry-day-14112746.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/rejected-shark-tank-deal-built-rs-400-crore-business-how-six-college-friends-turned-a-peanut-butter-idea-into-alpino-14113115.html",
+        "sentiment": "neutral",
+        "stocks": [],
+        "category": "orders"
+      }
+    ],
+    "regulatory": [
+      {
+        "headline": "Trading Plan: Can Nifty 50, Bank Nifty stage a rebound on the first day of the January F&O series?",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-bank-nifty-stage-a-rebound-on-the-first-day-of-the-january-f-o-series-14113407.html",
         "sentiment": "neutral",
         "stocks": [],
         "category": "regulatory"
       },
       {
-        "headline": "Sensex Today | Stock Market Live: Sensex recovers to trade flat, Nifty above 25,350; auto, private banks gain; FMCG under pressure",
+        "headline": "Daily Voice: Growth may cool in 2027 as GST-led consumption boost wanes, says CIO Amit Nigam",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-29-12-2026-liveblog-liveblog-14112747.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-growth-may-cool-in-2027-as-gst-led-consumption-boost-wanes-says-cio-amit-nigam-14113364.html",
         "sentiment": "positive",
         "stocks": [],
         "category": "regulatory"
       },
       {
-        "headline": "Bank of India shares fall up to 5% after cybersecurity incident: Should you buy, sell, or hold?",
+        "headline": "Technical View: Break below 25,200 could intensify selling in Nifty 50; Bank Nifty vulnerable below 62,400",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/bank-of-india-shares-fall-up-to-5-after-cybersecurity-incident-should-you-buy-sell-or-hold-14112537.html",
-        "sentiment": "negative",
+        "url": "https://www.moneycontrol.com/news/business/markets/technical-view-break-below-25-200-could-intensify-selling-in-nifty-50-bank-nifty-vulnerable-below-62-400-14113159.html",
+        "sentiment": "neutral",
         "stocks": [],
         "category": "regulatory"
       }
     ],
     "insider": [
       {
-        "headline": "Race for Baazar Kolkata\u2019s parent: TPG Capital enters exclusive talks for majority stake buy at Rs 4,700-crore valuation",
+        "headline": "Mukul Agrawal-mentored Sanshi Fund buys 1.57% stake in PNGS Reva Diamond Jewellery",
         "source": "MoneyControl",
-        "url": "https://www.moneycontrol.com/news/business/markets/race-for-baazar-kolkata-s-parent-tpg-capital-enters-exclusivity-for-majority-stake-buy-at-rs-4-700-crore-valuation-14112544.html",
+        "url": "https://www.moneycontrol.com/news/business/markets/mukul-agrawal-mentored-sanshi-fund-buys-1-57-stake-in-pngs-reva-diamond-jewellery-14113256.html",
         "sentiment": "neutral",
+        "stocks": [],
+        "category": "insider"
+      },
+      {
+        "headline": "This smallcap IT stock gains up to 6% on acquisition announcement",
+        "source": "MoneyControl",
+        "url": "https://www.moneycontrol.com/news/business/markets/this-smallcap-it-stock-gains-up-to-6-on-acquisition-announcement-14113147.html",
+        "sentiment": "positive",
         "stocks": [],
         "category": "insider"
       }
@@ -1285,7 +1296,7 @@
   "ipos": {
     "source": "InvestorGain",
     "source_url": "https://www.investorgain.com/report/ipo-gmp-live/331/",
-    "fetched_at": "2026-12-29T09:50:00.432639+05:30",
+    "fetched_at": "2026-12-30T08:24:39.251887+05:30",
     "disclaimer": "Grey market premium is unofficial, unregulated and indicative only. It does not guarantee listing gains or represent investment advice.",
     "open": [],
     "upcoming": []
